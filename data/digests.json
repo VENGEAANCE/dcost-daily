@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-11-16",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla opens personal Cybercab orders at $29,990",
+    "takeaway": "Invited buyers can order the two-seat Cybercab for December delivery, but it needs a $299 a month autonomy plan and only runs inside Robotaxi zones in Texas and Florida. Musk said the fee is too high and should be closer to $115.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/14/tesla-opens-cybercab-pre-orders-for-personal-use-with-geo-restrictions-and-a-299-monthly-fee/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/10/tesla-cybercab-getty.jpg?resize=1200,834",
+    "imageAlt": "Tesla opens personal Cybercab orders at $29,990",
+    "imageCredit": "TechCrunch"
+   },
+   {
+    "tag": "SpaceX",
+    "title": "SpaceX catches Starship from orbit for the first time",
+    "takeaway": "Ship 42 deployed 26 Starlink V3 satellites, circled Earth 14 times and landed in the tower arms 22.5 hours after launch. The Super Heavy booster aborted its catch after a short boostback burn and was destroyed offshore.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/14/spacex-plans-to-try-first-ever-catch-of-starship-rocket-from-orbit.html",
+    "image": null,
+    "imageAlt": "SpaceX catches Starship from orbit for the first time",
+    "imageCredit": "CNBC"
+   },
+   {
+    "tag": "Tesla",
+    "title": "Tesla Robotaxi now runs 24/7 in every city it serves",
+    "takeaway": "Service went from 20-hour days to around the clock in under two weeks, and Tesla also launched in San Antonio and grew its Austin service area.",
+    "source": "Drive Tesla",
+    "url": "https://driveteslacanada.ca/news/drive-tesla-download-november-9-15/",
+    "image": "https://driveteslacanada.ca/wp-content/uploads/2026/11/drive-tesla-download-november-9-15.jpg",
+    "imageAlt": "Tesla Robotaxi now runs 24/7 in every city it serves",
+    "imageCredit": "Drive Tesla"
+   },
+   {
+    "tag": "Tesla",
+    "title": "Tesla China sales hit their lowest month since 2022",
+    "takeaway": "Tesla sold 8,817 cars in China in October, down 66% from a year earlier, while Giga Shanghai still exported more than 59,000 vehicles.",
+    "source": "Drive Tesla",
+    "url": "https://driveteslacanada.ca/news/drive-tesla-download-november-9-15/",
+    "image": null,
+    "imageAlt": "Tesla China sales hit their lowest month since 2022",
+    "imageCredit": "Drive Tesla"
+   },
+   {
+    "tag": "EV",
+    "title": "Nissan's $20K NX7 plug-in hybrid gets about 198 miles of electric range",
+    "takeaway": "Dongfeng Nissan opened orders in China for the Model Y-sized NX7, which pairs a 40.9 kWh LFP battery with a small gas engine for about 1,035 miles of total range.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/14/20k-nissan-nx7-phev-goes-on-sale-with-nearly-200-miles-of-electric-range/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/nissan_nx7.jpg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Nissan's $20K NX7 plug-in hybrid gets about 198 miles of electric range",
+    "imageCredit": "Electrek"
+   }
+  ]
+ },
+ {
   "date": "2026-11-09",
   "stories": [
    {
