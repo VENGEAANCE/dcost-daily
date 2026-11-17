@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-11-17",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla will build Cybercabs at Giga Berlin",
+    "takeaway": "Tesla is spending €3 billion on a new Giga Berlin building that can make up to 1 million Cybercabs a year, with construction starting in 2027 and production in 2029.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/16/tesla-goes-all-in-on-the-cybercab-with-upcoming-e3b-berlin-gigafactory-expansion/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/09/Tesla-cybercab-Getty.jpg?resize=1200,900",
+    "imageAlt": "Tesla will build Cybercabs at Giga Berlin",
+    "imageCredit": "TechCrunch"
+   },
+   {
+    "tag": "Tesla",
+    "title": "Tesla nearly doubles its Miami Robotaxi area",
+    "takeaway": "The Miami service zone grew from about 31 to 59 square miles and now reaches Downtown Miami, Brickell and Biscayne Bay, days after Robotaxi went 24/7.",
+    "source": "Not a Tesla App",
+    "url": "https://www.notateslaapp.com/news/5021/tesla-nearly-doubles-miami-robotaxi-service-area-expands-into-downtown",
+    "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/robotaxi-miami-expansion-nov-16-2026.webp/819428dc1dbc0c0385682c1a276ebcf1/robotaxi-miami-expansion-nov-16-2026.jpg",
+    "imageAlt": "Tesla nearly doubles its Miami Robotaxi area",
+    "imageCredit": "Not a Tesla App"
+   },
+   {
+    "tag": "SpaceX",
+    "title": "Musk says Starship V4 will be about 70 meters long",
+    "takeaway": "The next Starship upper stage will be roughly 40% longer, carry over 60% more propellant and use nine Raptor engines instead of six.",
+    "source": "Space.com",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/elon-musk-says-spacexs-starship-already-the-largest-rocket-on-earth-will-get-even-bigger-with-next-gen-v4-model",
+    "image": "https://cdn.mos.cms.futurecdn.net/3Fkrm7hcfY8Smci3nzStBA-2560-80.jpg",
+    "imageAlt": "Musk says Starship V4 will be about 70 meters long",
+    "imageCredit": "Space.com"
+   },
+   {
+    "tag": "EV",
+    "title": "BYD is bringing its $10K Seagull EV to Europe",
+    "takeaway": "The bigger second-generation Seagull, with five-minute Flash Charging and rear-wheel drive, will reportedly replace the larger Dolphin hatch overseas.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/16/byd-bringing-10000-great-seagull-ev-overseas/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/BYD-Great-Seagull-Europe.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "BYD is bringing its $10K Seagull EV to Europe",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "AI",
+    "title": "Alibaba launches its Qwen4-Max AI model",
+    "takeaway": "Alibaba's new flagship model has a 1 million token context window and native vision, and it cuts the average cost per task by about 60% versus the last version.",
+    "source": "Alibaba Cloud",
+    "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max",
+    "image": "https://img.alicdn.com/tfs/TB1xpNqnmslXu8jSZFuXXXg7FXa-1200-630.png",
+    "imageAlt": "Alibaba launches its Qwen4-Max AI model",
+    "imageCredit": "Alibaba Cloud"
+   }
+  ]
+ },
+ {
   "date": "2026-11-16",
   "stories": [
    {
