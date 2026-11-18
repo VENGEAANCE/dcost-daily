@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-11-18",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Cybercab buyers can't charge at home yet",
+    "takeaway": "The $29,990 Cybercab has no onboard charger, so it only takes DC fast charging, and the wireless home pad Tesla has teased since 2023 still isn't for sale.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/17/tesla-cybercab-home-charging-wireless-problem/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2024/10/Tesla-wireless-charging-rate.jpg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Cybercab buyers can't charge at home yet",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "EV",
+    "title": "Waymo pulls its robotaxis off all US freeways",
+    "takeaway": "After California's DMV banned Waymo from state freeways over repeated construction zone incursions, Waymo paused freeway rides in every market while it reviews performance.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/17/waymo-suspends-freeway-rides-nationwide-after-california-dmv-order/",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/11/SF_WAYMO-FREEWAY_FRONT.jpg?resize=1200,801",
+    "imageAlt": "Waymo pulls its robotaxis off all US freeways",
+    "imageCredit": "TechCrunch"
+   },
+   {
+    "tag": "EV",
+    "title": "BMW starts building its first US-made EV, the iX5",
+    "takeaway": "The iX5 is coming off the Spartanburg line at about 70 a day, starts at $79,800 with up to an estimated 456 miles of range, and reaches dealers in early 2027.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/17/bmws-first-us-built-ev-delivers-435-miles-range-fast-charging/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/BMW-iX5-first-US-EV-1.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "BMW starts building its first US-made EV, the iX5",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "Charging",
+    "title": "GM EVs can now Plug & Charge at Electrify America",
+    "takeaway": "Chevrolet, Cadillac and GMC EVs with CCS ports enrolled in Energy Pass can start charging just by plugging in, and NACS models get the feature in early 2027.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/17/gm-easier-ev-drivers-charge-electrify-america/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/GM-EV-Charging-Electrify-America.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "GM EVs can now Plug & Charge at Electrify America",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "AI",
+    "title": "Google brings Gemini Tasks to free users",
+    "takeaway": "Gemini's Tasks mode, which can call businesses, book appointments and pay with Google Pay, is now free for the hundreds of millions of people using the new Gemini 4 Hydrogen model.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/17/google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472-1.jpg?w=1024",
+    "imageAlt": "Google brings Gemini Tasks to free users",
+    "imageCredit": "TechCrunch"
+   }
+  ]
+ },
+ {
   "date": "2026-11-17",
   "stories": [
    {
