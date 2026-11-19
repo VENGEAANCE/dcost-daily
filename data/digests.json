@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-11-19",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla's 2026.44.1 update goes wide with new FSD builds",
+    "takeaway": "HW4 cars get FSD v14.3.13 and HW3 cars get FSD v14.3 Lite, plus a new Charger Network View that makes charging pins easier to read on the map.",
+    "source": "Tesla Oracle",
+    "url": "https://www.teslaoracle.com/2026/11/18/tesla-update-2026-44-1-goes-wide-release-with-fsd-v14-3-lite-hw3-fsd-v14-3-13-hw4-and-charger-network-view-release-notes/",
+    "image": "https://www.teslaoracle.com/wp-content/uploads/2026/11/Tesla-Update-2026.44.1-Screenshot-Charger-Network.jpg",
+    "imageAlt": "Tesla's 2026.44.1 update goes wide with new FSD builds",
+    "imageCredit": "Tesla Oracle"
+   },
+   {
+    "tag": "Charging",
+    "title": "IONNA adds Plug & Charge for Teslas",
+    "takeaway": "Tesla drivers can now plug in and charge without an app at IONNA stations, which just opened its largest site yet with 22 bays of 400 kW charging in Westminster, California.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/18/ionna-enables-plug-charge-for-tesla-opens-22-bay-site-in-westminster-ca/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/P1240182.jpg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "IONNA adds Plug & Charge for Teslas",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "EV",
+    "title": "Ford starts making EV battery cells in Michigan",
+    "takeaway": "Ford's $3 billion Marshall plant is now shipping lower-cost LFP cells built with licensed CATL tech, first for prototypes of its small electric pickup.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/18/ford-us-battery-cells-catl-tech.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108554182-1795013717847-Final_inspection.jpg?v=1795014061&w=1920&h=1080",
+    "imageAlt": "Ford starts making EV battery cells in Michigan",
+    "imageCredit": "CNBC"
+   },
+   {
+    "tag": "Tesla",
+    "title": "Tesla opens its first Semi Megacharger in Texas",
+    "takeaway": "The 8-stall Mesquite site brings Tesla to 7 public Megacharger locations, well short of the 37 it planned to open in 2026.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/18/tesla-semi-megacharger-network-mesquite-texas/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Tesla-Megacharger-texas.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Tesla opens its first Semi Megacharger in Texas",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "AI",
+    "title": "OpenAI launches GPT-6.2 Astra and Sol",
+    "takeaway": "Astra is OpenAI's new top model for hard professional work and Sol is a cheaper everyday model, and both aim to do more with fewer tokens.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "image": "https://cdn.openai.com/mdx-assets/e193aefe-5e58-431c-8cd2-adadac0c1496/44573edd-9653-49b3-ba07-7b3643545ef9.d3072be3.png",
+    "imageAlt": "OpenAI launches GPT-6.2 Astra and Sol",
+    "imageCredit": "OpenAI"
+   }
+  ]
+ },
+ {
   "date": "2026-11-18",
   "stories": [
    {
