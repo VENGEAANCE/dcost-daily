@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-11-20",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla Cybercab rides open to the public in Dallas",
+    "takeaway": "Dallas is the second US city after Austin where anyone can hail the steering-wheel-free Cybercab through the Tesla Robotaxi app.",
+    "source": "Teslarati",
+    "url": "https://www.teslarati.com/tesla-cybercab-without-steering-wheel-pedals-expands-public-rides-dallas/",
+    "image": "https://www.teslarati.com/wp-content/uploads/2026/07/tesla-cybercab-employee-rides-texas-1000x600.jpg",
+    "imageAlt": "Tesla Cybercab rides open to the public in Dallas",
+    "imageCredit": "Teslarati"
+   },
+   {
+    "tag": "SpaceX",
+    "title": "SpaceX designs rooftop mini cell towers for Starlink phones",
+    "takeaway": "Musk says the small towers go into production in 2027 to fix indoor dead zones, alongside a Direct-to-Cell V2 constellation next year with 40 times the bandwidth.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/19/elon-musk-says-spacex-has-a-plan-to-eliminate-cell-phone-dead-zones/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/10/starlink.jpg?resize=1200,800",
+    "imageAlt": "SpaceX designs rooftop mini cell towers for Starlink phones",
+    "imageCredit": "TechCrunch"
+   },
+   {
+    "tag": "Charging",
+    "title": "GM pilot will pay California EV owners for grid power",
+    "takeaway": "Select Southern California Edison customers with Chevy, GMC or Cadillac EVs can get over $16,000 toward vehicle-to-home gear and installation, and earn money when the grid needs power.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/19/gms-v2g-pilot-wants-to-pay-california-drivers-for-power-from-parked-evs/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/GM-hp-v2hsolutions.jpg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "GM pilot will pay California EV owners for grid power",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "EV",
+    "title": "Kia plans its cheapest EV yet for 2027",
+    "takeaway": "Kia says it will unveil a new small EV next year that could start around $22,000 to $24,000.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/19/kias-cheapest-ev-coming-2027-under-25k/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Kia-cheapest-EV-EV1.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Kia plans its cheapest EV yet for 2027",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "AI",
+    "title": "Google opens Genie 4 world generation to developers",
+    "takeaway": "Developers can now use the Gemini API and AI Studio to turn a text prompt or image into a playable 720p world with sound that changes on command.",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Genie_4_Social_Share.max-1440x810.png",
+    "imageAlt": "Google opens Genie 4 world generation to developers",
+    "imageCredit": "Google"
+   }
+  ]
+ },
+ {
   "date": "2026-11-19",
   "stories": [
    {
