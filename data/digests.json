@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-11-23",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla starts rolling out FSD v15",
+    "takeaway": "The first wave adds Reality View, a real-time AI video view of the road, plus speed camera slowdowns and a new Bike Rack Mode.",
+    "source": "Teslarati",
+    "url": "https://www.teslarati.com/tesla-full-self-driving-v15-first-hand-look-at-reality-view-new-features/",
+    "image": "https://www.teslarati.com/wp-content/uploads/2026/11/v15_thumbnail-1000x600.jpg",
+    "imageAlt": "Tesla starts rolling out FSD v15",
+    "imageCredit": "Teslarati"
+   },
+   {
+    "tag": "Tesla",
+    "title": "Italy approves Tesla Assisted Driving",
+    "takeaway": "Italy is the 12th EU country to grant provisional approval for TAD, Europe's version of Tesla's supervised Full Self-Driving.",
+    "source": "Teslarati",
+    "url": "https://www.teslarati.com/tesla-assisted-driving-tad-lands-approval-italy-12th-eu-country/",
+    "image": "https://www.teslarati.com/wp-content/uploads/2025/11/fsd_supervised-interior-1-1000x600.jpg",
+    "imageAlt": "Italy approves Tesla Assisted Driving",
+    "imageCredit": "Teslarati"
+   },
+   {
+    "tag": "SpaceX",
+    "title": "SpaceX will retire the first Starship caught by the tower",
+    "takeaway": "Musk says Ship 42, caught by the chopsticks after Flight 15, will go on display instead of flying again.",
+    "source": "Space.com",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-will-retire-1st-starship-upper-stage-ever-caught-by-chopsticks-elon-musk-says",
+    "image": "https://cdn.mos.cms.futurecdn.net/FBiquE8ByNwXYMJZeaXVkm-2560-80.jpg",
+    "imageAlt": "SpaceX will retire the first Starship caught by the tower",
+    "imageCredit": "Space.com"
+   },
+   {
+    "tag": "EV",
+    "title": "Hyundai readies an all-electric Porter work truck",
+    "takeaway": "Hyundai is reportedly close to revealing an electric Porter pickup, its first new work truck in 22 years.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/21/rumor-hyundai-is-getting-ready-to-roll-out-an-all-new-all-electric-work-truck/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/porter_pickup.jpg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Hyundai readies an all-electric Porter work truck",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "AI",
+    "title": "NVIDIA releases a small self-driving AI model for cars",
+    "takeaway": "Alpamayo 2 Edge is a 2B-parameter model that plans and explains driving moves on NVIDIA's in-car DRIVE Thor computer.",
+    "source": "MarkTechPost",
+    "url": "https://www.marktechpost.com/2026/11/22/nvidia-alpamayo-2-edge-2b-reasoning-vla-drive-thor/",
+    "image": "https://www.marktechpost.com/wp-content/uploads/2026/11/WP-BLOG-BANNER-1113454-scaled.png",
+    "imageAlt": "NVIDIA releases a small self-driving AI model for cars",
+    "imageCredit": "MarkTechPost"
+   }
+  ]
+ },
+ {
   "date": "2026-11-20",
   "stories": [
    {
