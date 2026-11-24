@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-11-24",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Musk says built-in Starlink could reach every Tesla",
+    "takeaway": "Musk said Starlink could be built into every Tesla model by the end of next year to keep riders online during unsupervised FSD, except in China.",
+    "source": "Teslarati",
+    "url": "https://www.teslarati.com/tesla-starlink-built-in-ai5/",
+    "image": "https://www.teslarati.com/wp-content/uploads/2026/11/tesla-fsd-v15-touchscreen-1000x600.jpg",
+    "imageAlt": "Musk says built-in Starlink could reach every Tesla",
+    "imageCredit": "Teslarati"
+   },
+   {
+    "tag": "EV",
+    "title": "BMW iX4 enters production with 428 miles of range",
+    "takeaway": "BMW's electric iX4 is now being built in Hungary and goes on sale in March 2027 with up to 428 miles of EPA range.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/23/bmws-ix4-promises-428-miles-range-and-ultra-fast-charging/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/BMW-iX4-production-launch.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "BMW iX4 enters production with 428 miles of range",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "EV",
+    "title": "Subaru adds a cheaper front-drive Uncharted EV",
+    "takeaway": "The 2027 Uncharted EV Premium FWD starts at $34,995, while the all-wheel-drive Sport and GT start at $39,795 and $43,795.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/23/subaru-cuts-ev-prices-dropping-most-distinctive-feature/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/10/Subaru-Uncharted-EV-charging.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Subaru adds a cheaper front-drive Uncharted EV",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "SpaceX",
+    "title": "Most new Starlink customers are paying less",
+    "takeaway": "Navi data shows about two-thirds of new US Starlink homes get discounts under the new dynamic pricing, some as steep as 30% to 50%.",
+    "source": "Light Reading",
+    "url": "https://www.lightreading.com/satellite/most-new-starlink-subs-can-score-better-deals-under-dynamic-pricing-model-navi",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt0ff04184643edc93/681283395faf70cfa7c1836a/Starlink_internet_dish_receiver_is_displayed_for_sale.jpg?disable=upscale&width=1200&height=630&fit=crop",
+    "imageAlt": "Most new Starlink customers are paying less",
+    "imageCredit": "Light Reading"
+   },
+   {
+    "tag": "AI",
+    "title": "Claude can now fix and approve pull requests",
+    "takeaway": "Anthropic's new Claude Ship adds beta agents that fix failing checks and merge conflicts and can approve routine code changes.",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/STKB364_CLAUDE_2_C_96d15c-1.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "imageAlt": "Claude can now fix and approve pull requests",
+    "imageCredit": "The Verge"
+   }
+  ]
+ },
+ {
   "date": "2026-11-23",
   "stories": [
    {
