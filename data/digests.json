@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-11-25",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla keeps cars on AI4 and saves AI5 for Optimus",
+    "takeaway": "Musk said Tesla vehicles will stay on the AI4 computer, which he called enough for superhuman driving, while the next AI5 chip goes to the Optimus robot.",
+    "source": "Teslarati",
+    "url": "https://www.teslarati.com/tesla-eyes-ai5-chip-exclusive-optimus-trait-not-needed-self-driving/",
+    "image": "https://www.teslarati.com/wp-content/uploads/2026/04/tesla-ai5-chip-1000x600.jpeg",
+    "imageAlt": "Tesla keeps cars on AI4 and saves AI5 for Optimus",
+    "imageCredit": "Teslarati"
+   },
+   {
+    "tag": "SpaceX",
+    "title": "SpaceX drops $738M in rural broadband subsidies",
+    "takeaway": "SpaceX will still connect every rural location it won under the BEAD program, with free dishes for new subscribers, but without taking the federal money.",
+    "source": "Teslarati",
+    "url": "https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/",
+    "image": "https://www.teslarati.com/wp-content/uploads/2026/10/elon-musk-spacex-hq-grok-bot-phone-1000x600.jpg",
+    "imageAlt": "SpaceX drops $738M in rural broadband subsidies",
+    "imageCredit": "Teslarati"
+   },
+   {
+    "tag": "EV",
+    "title": "VW will pay German EV owners up to €720 to stay plugged in",
+    "takeaway": "VW's Elli launches a vehicle-to-grid plan in December that pays €0.24 per plugged-in hour, up to €60 a month, with a €1,995 bidirectional home charger.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/24/vw-will-pay-ev-drivers-in-germany-up-to-e720-to-plug-in-at-home/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/B2026CW00331_large.jpg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "VW will pay German EV owners up to €720 to stay plugged in",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "EV",
+    "title": "Lucid Gravity robotaxis start driverless testing",
+    "takeaway": "Lucid, Uber and Nuro pulled the safety drivers from Gravity SUVs in the Bay Area ahead of a planned paid launch there in early 2027.",
+    "source": "InsideEVs",
+    "url": "https://insideevs.com/news/816506/lucid-gravity-robotaxis-driverless-testing/",
+    "image": null,
+    "imageAlt": "Lucid Gravity robotaxis start driverless testing",
+    "imageCredit": "InsideEVs"
+   },
+   {
+    "tag": "AI",
+    "title": "Pinterest lets parents limit AI content for teens",
+    "takeaway": "New parental controls let parents set how much AI-generated content shows up in their teen's Pinterest feed, a first among major social apps.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/01/pinterest-header.jpg?resize=1200,800",
+    "imageAlt": "Pinterest lets parents limit AI content for teens",
+    "imageCredit": "TechCrunch"
+   }
+  ]
+ },
+ {
   "date": "2026-11-24",
   "stories": [
    {
