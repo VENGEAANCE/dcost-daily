@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-11-27",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla adds 29 mobile Supercharger stalls for Thanksgiving",
+    "takeaway": "The temporary stalls at busy California and Arizona sites add to 1,027 permanent US stalls Tesla opened over the last 56 days.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/26/tesla-deploys-mobile-superchargers-thanksgiving-travel/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/tesla-mobile-supercharger-firebaugh.jpg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Tesla adds 29 mobile Supercharger stalls for Thanksgiving",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "Tesla",
+    "title": "Tesla nearly doubles its Dallas Robotaxi zone",
+    "takeaway": "The service area grew from about 82 to roughly 150 square miles, and Tesla says more cars and lower fares are coming.",
+    "source": "Not a Tesla App",
+    "url": "https://www.notateslaapp.com/news/5081/tesla-nearly-doubles-dallas-robotaxi-service-area",
+    "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-dallas-robotaxi-geofence-expansion-nov-25-2026.webp/d4ea7923704d2aa5e9e801d18e4ebf54/tesla-dallas-robotaxi-geofence-expansion-nov-25-2026.jpg",
+    "imageAlt": "Tesla nearly doubles its Dallas Robotaxi zone",
+    "imageCredit": "Not a Tesla App"
+   },
+   {
+    "tag": "Tesla",
+    "title": "Teslas can now precondition the battery on demand",
+    "takeaway": "Software update 2026.44.3.1 lets owners warm the battery manually before fast charging, which helps at third-party stations.",
+    "source": "Drive Tesla",
+    "url": "https://driveteslacanada.ca/news/tesla-2026-44-3-1-manual-battery-preconditioning/",
+    "image": "https://driveteslacanada.ca/wp-content/uploads/2026/11/su_2026-44-3-1_manual-battery-preconditioning.png",
+    "imageAlt": "Teslas can now precondition the battery on demand",
+    "imageCredit": "Drive Tesla"
+   },
+   {
+    "tag": "EV",
+    "title": "Suzuki revives the Ignis as a small, low-cost EV",
+    "takeaway": "The city car uses a 26 kWh LFP battery and a 91 hp motor, with European sales starting in summer 2027.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/25/suzuki-revives-ignis-low-cost-global-ev-images/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Suzuki-Ignis-EV.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Suzuki revives the Ignis as a small, low-cost EV",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "AI",
+    "title": "Volvo starts training humanoid robots for its factory",
+    "takeaway": "Two Hexagon AEON humanoids are learning parts placement at Volvo's Ghent plant ahead of a larger pilot in early 2027.",
+    "source": "The Next Web",
+    "url": "https://thenextweb.com/news/volvo-humanoid-robots-hexagon-aeon-ghent",
+    "image": "https://media.thenextweb.com/2026/11/volvo-aeon-humanoid-robot-ghent-training.jpg",
+    "imageAlt": "Volvo starts training humanoid robots for its factory",
+    "imageCredit": "The Next Web"
+   }
+  ]
+ },
+ {
   "date": "2026-11-26",
   "stories": [
    {
