@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-11-30",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla moves to buy German machine maker EMAG for Optimus",
+    "takeaway": "A German antitrust filing shows Tesla plans to acquire assets of EMAG, whose precision machines make the gears and actuators humanoid robots need.",
+    "source": "Teslarati",
+    "url": "https://www.teslarati.com/tesla-bolster-optimus-company-acquisition-emag-germany/",
+    "image": "https://www.teslarati.com/wp-content/uploads/2026/01/elon-musk-optimus-robot-factory-mass-production-Medium.jpeg",
+    "imageAlt": "Tesla moves to buy German machine maker EMAG for Optimus",
+    "imageCredit": "Teslarati"
+   },
+   {
+    "tag": "Tesla",
+    "title": "FSD v15 reaches older AI4 Model Ys",
+    "takeaway": "Tesla is now rolling FSD v15 out to Hardware 4 Model Ys built before the Juniper refresh, even though they lack a front bumper camera.",
+    "source": "Not a Tesla App",
+    "url": "https://www.notateslaapp.com/news/5092/tesla-fsd-v15-rolls-out-to-model-ys-without-front-bumper-cameras",
+    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-v15-on-pre-juniper-model-y-without-front-bumper-camera.png/f7bfe819f9c8b0a3ab9bcc4c14f34314/fsd-v15-on-pre-juniper-model-y-without-front-bumper-camera.jpg",
+    "imageAlt": "FSD v15 reaches older AI4 Model Ys",
+    "imageCredit": "Not a Tesla App"
+   },
+   {
+    "tag": "EV",
+    "title": "XPeng speeds up charging with a free software update",
+    "takeaway": "An over-the-air update moves eligible 5C models to 6C charging, cutting a 10 to 80 percent charge from 12 minutes to about 10.7 on a fast enough charger.",
+    "source": "CarNewsChina",
+    "url": "https://carnewschina.com/2026/11/28/xpeng-to-cut-10-80-charging-time-by-11-on-existing-evs-via-over-the-air-update/",
+    "image": null,
+    "imageAlt": "XPeng speeds up charging with a free software update",
+    "imageCredit": "CarNewsChina"
+   },
+   {
+    "tag": "EV",
+    "title": "CATL unveils a 100 kWh swappable battery for bigger EVs",
+    "takeaway": "The new Choco-Swap pack claims about 700 km of CLTC range and a 99-second swap, aimed at larger passenger cars.",
+    "source": "electrive",
+    "url": "https://www.electrive.com/2026/11/27/catl-introduces-100kwh-30-swappable-battery-for-passenger-cars/",
+    "image": "https://www.electrive.com/media/2026/11/202611-catl-baic-choco-swap-station.jpg",
+    "imageAlt": "CATL unveils a 100 kWh swappable battery for bigger EVs",
+    "imageCredit": "electrive"
+   },
+   {
+    "tag": "EV",
+    "title": "Japan's EV subsidy money runs out",
+    "takeaway": "Japan stopped taking EV subsidy applications until at least January, leaving buyers and dealers unsure what new EVs will cost.",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/japan-s-ev-subsidy-program-runs-dry-leaving-dealers-and-drivers-in-lurch",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F1%2F5%2F5%2F13485519-1-eng-GB%2F2c9448652743-photo_SXM2026111900012066.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+    "imageAlt": "Japan's EV subsidy money runs out",
+    "imageCredit": "Nikkei Asia"
+   }
+  ]
+ },
+ {
   "date": "2026-11-27",
   "stories": [
    {
