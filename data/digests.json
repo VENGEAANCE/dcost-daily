@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-12-01",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla warns drivers who skip the Supercharger waitlist",
+    "takeaway": "Drivers who plug in at a busy site without joining the virtual queue now get a warning that repeat violations may restrict their access, as the waitlist reaches 300 locations.",
+    "source": "Not a Tesla App",
+    "url": "https://www.notateslaapp.com/news/5105/what-happens-if-you-cut-in-front-of-someone-at-a-supercharger-queue",
+    "image": "https://www.notateslaapp.com/img/containers/article_images/charging/tesla-supercharger-waitlist-violation-notification.webp/4d02b6d3e4cfaae87c69c6ddb78f9151/tesla-supercharger-waitlist-violation-notification.jpg",
+    "imageAlt": "Tesla warns drivers who skip the Supercharger waitlist",
+    "imageCredit": "Not a Tesla App"
+   },
+   {
+    "tag": "Tesla",
+    "title": "Tesla opens its first Semi Megacharger in North Carolina",
+    "takeaway": "A new two-stall site in Charlotte gives Tesla Semi fleets a place to charge in the state, following new Megachargers in Texas and Illinois this fall.",
+    "source": "TeslaNorth",
+    "url": "https://teslanorth.com/2026/11/30/tesla-semi-first-north-carolina-megacharger-charlotte/",
+    "image": "https://cdn.teslanorth.com/wp-content/uploads/2026/11/tesla-semi-megacharger-charlotte-north-carolina-1200x675.jpg",
+    "imageAlt": "Tesla opens its first Semi Megacharger in North Carolina",
+    "imageCredit": "TeslaNorth"
+   },
+   {
+    "tag": "EV",
+    "title": "BMW delivers the first new i3 sedans",
+    "takeaway": "The first Neue Klasse i3 sedans went to customers in Munich, and U.S. deliveries are scheduled to start next quarter.",
+    "source": "InsideEVs",
+    "url": "https://insideevs.com/news/817311/bmw-i3-first-deliveries-us-next/",
+    "image": null,
+    "imageAlt": "BMW delivers the first new i3 sedans",
+    "imageCredit": "InsideEVs"
+   },
+   {
+    "tag": "EV",
+    "title": "New charger with a built-in battery skips grid upgrades",
+    "takeaway": "ZOE's Z BOX-EV pairs a 218.88 kWh battery with 180 kW fast charging, so sites with as little as a 30 kVA grid hookup can offer DC fast charging.",
+    "source": "pv magazine",
+    "url": "https://www.pv-magazine.com/2026/12/01/zoe-energy-storage-unveils-battery-integrated-ev-charger-for-grid-constrained-locations/",
+    "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Z-BOX-product-photo-scaled.png",
+    "imageAlt": "New charger with a built-in battery skips grid upgrades",
+    "imageCredit": "pv magazine"
+   },
+   {
+    "tag": "AI",
+    "title": "Cursor is now Grok Build",
+    "takeaway": "SpaceXSI is folding Cursor into the Grok brand as the Grok Build desktop app, with the IDE, agent sessions and third-party models working as before.",
+    "source": "Grok",
+    "url": "https://grok.com/news/cursor-is-now-grok-build",
+    "image": "https://grok.com/grok-marketing-site/images/news-covers/grok/cursor-is-now-grok-build-3eebf200.png",
+    "imageAlt": "Cursor is now Grok Build",
+    "imageCredit": "Grok"
+   }
+  ]
+ },
+ {
   "date": "2026-11-30",
   "stories": [
    {
