@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-12-02",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla sets a Dec. 10 Cybercab launch in Miami",
+    "takeaway": "Tesla's Robotaxi account teased Cybercab Miami for 12/10, which would make Miami the first city outside Texas to get the purpose-built two-seater.",
+    "source": "Teslarati",
+    "url": "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/",
+    "image": "https://www.teslarati.com/wp-content/uploads/2026/05/tesla-cybertruck-towing-cybercab-1000x600.jpg",
+    "imageAlt": "Tesla sets a Dec. 10 Cybercab launch in Miami",
+    "imageCredit": "Teslarati"
+   },
+   {
+    "tag": "Tesla",
+    "title": "Tesla opens its first V4 Superchargers in South Korea",
+    "takeaway": "Sixteen 500 kW V4 stalls opened at an expressway rest area and are open to other EV brands, though no Tesla sold in Korea can use the full output yet.",
+    "source": "Automotive World",
+    "url": "https://www.automotiveworld.com/news/tesla-opens-its-first-v4-superchargers-in-south-korea/",
+    "image": "https://media.automotiveworld.com/app/uploads/2026/12/01114630/tesla-superchargers-in-korea-offic-e1796125609413.jpg",
+    "imageAlt": "Tesla opens its first V4 Superchargers in South Korea",
+    "imageCredit": "Automotive World"
+   },
+   {
+    "tag": "EV",
+    "title": "Lucid Gravity drives 623 miles on one charge",
+    "takeaway": "The Gravity set a Guinness World Record for the longest journey by an electric SUV on a single charge, covering 1,002 km without stopping.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Lucid-Gravity-electric-SUV-range-record.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Lucid Gravity drives 623 miles on one charge",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "Charging",
+    "title": "Xcel pays EV drivers to charge off-peak at home",
+    "takeaway": "Xcel's new Charging Perks program pays $50 to sign up plus a $25 or $75 yearly bill credit for letting it shift home charging to low-demand hours.",
+    "source": "Xcel Energy",
+    "url": "https://newsroom.xcelenergy.com/news/xcel-energy-launches-program-to-reward-electric-vehicle-owners-for-off-peak-charging",
+    "image": "https://iprsoftwaremedia.com/418/files/202612/1aefbe519f6ae2823d57c40b373ef4fe/6b0efaf63d6332e07f31d387_Xcel%20EV-4375-smaller/Xcel%20EV-4375-smaller_thmb.jpg?v=70a90bc5-4a72-4897-a8ca-eb9c9f141783",
+    "imageAlt": "Xcel pays EV drivers to charge off-peak at home",
+    "imageCredit": "Xcel Energy"
+   },
+   {
+    "tag": "SpaceX",
+    "title": "Starlink will deorbit about 1,000 satellites",
+    "takeaway": "Starlink now requires every satellite to keep continuous ground contact and is steering about 1,000 into controlled reentries over open ocean.",
+    "source": "TeslaNorth",
+    "url": "https://teslanorth.com/2026/12/01/starlink-deorbit-1000-satellites-safety-rule/",
+    "image": "https://cdn.teslanorth.com/wp-content/uploads/2024/12/starlink-satellites-hero.jpeg",
+    "imageAlt": "Starlink will deorbit about 1,000 satellites",
+    "imageCredit": "TeslaNorth"
+   }
+  ]
+ },
+ {
   "date": "2026-12-01",
   "stories": [
    {
