@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-12-03",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla drops its AI4.5 self-driving chip",
+    "takeaway": "Tesla reportedly scrapped the AI4.5 computer because its memory could not move data fast enough for self-driving, and is eyeing Intel as a backup chipmaker.",
+    "source": "TrendForce",
+    "url": "https://www.trendforce.com/news/2026/12/03/news-tesla-reportedly-scraps-ai4-5-over-memory-bottlenecks-eyes-intel-foundry-backup-amid-terafab-delays/",
+    "image": "https://img.trendforce.com/blog/wp-content/uploads/2026/07/02184636/Elon-Musk-Optimus-20260702_-624x468.jpg",
+    "imageAlt": "Tesla drops its AI4.5 self-driving chip",
+    "imageCredit": "TrendForce"
+   },
+   {
+    "tag": "EV",
+    "title": "EVs outsell gas cars in the EU over a full year",
+    "takeaway": "Fully electric cars took 23% of EU new-car registrations in the 12 months to October, edging out petrol at 22% for the first time, per Ember.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/02/Tesla-Model-Y-Standard-AWD.jpg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "EVs outsell gas cars in the EU over a full year",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "EV",
+    "title": "Toyota Highlander EV gets 315 miles of range",
+    "takeaway": "Toyota's first three-row EV will be built in Kentucky with batteries from its North Carolina plant and an estimated 315-mile range.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/12/02/toyota-highlander-ev-315-miles-range-us-made-batteries/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Toyota-Highlander-EV-US-batteries.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Toyota Highlander EV gets 315 miles of range",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "AI",
+    "title": "Motional robotaxis go driverless on Uber in Las Vegas",
+    "takeaway": "Uber riders in Las Vegas can now be matched with a fully driverless Hyundai Ioniq 5 robotaxi at no extra cost.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/motional-las-vegas.jpg?resize=1200,800",
+    "imageAlt": "Motional robotaxis go driverless on Uber in Las Vegas",
+    "imageCredit": "TechCrunch"
+   },
+   {
+    "tag": "xAI",
+    "title": "Grok Bot adds small business connectors",
+    "takeaway": "xAI added QuickBooks, Gusto, Shopify, HubSpot and more so Grok Bots can handle bookkeeping, sales and marketing work directly.",
+    "source": "Grok",
+    "url": "https://grok.com/news/grok-bot-small-business-connectors",
+    "image": "https://grok.com/grok-marketing-site/images/news-covers/grok/grok-bot-small-business-connectors-006f7ff8.png",
+    "imageAlt": "Grok Bot adds small business connectors",
+    "imageCredit": "Grok"
+   }
+  ]
+ },
+ {
   "date": "2026-12-02",
   "stories": [
    {
