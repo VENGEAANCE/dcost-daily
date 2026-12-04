@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-12-04",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla starts its driver assistance rollout in China",
+    "takeaway": "Tesla began pushing its FSD-based Tesla Assisted Driving software to Chinese owners on Dec. 4 and dropped Enhanced Autopilot from its China site, with activation expected in two to six weeks.",
+    "source": "CarNewsChina",
+    "url": "https://carnewschina.com/2026/12/04/tesla-starts-pushing-its-fsd-based-driver-assistance-to-owners-in-china-pulls-eap-from-its-website/",
+    "image": "https://carnewschina.com/wp-content/uploads/2026/12/e59bbee78987-29-e1796380888450.png",
+    "imageAlt": "Tesla starts its driver assistance rollout in China",
+    "imageCredit": "CarNewsChina"
+   },
+   {
+    "tag": "Tesla",
+    "title": "Musk promises HW3 owners an FSD transfer discount",
+    "takeaway": "Musk said HW3 owners who bought FSD will get a discount to move it to a newer Tesla, but gave no amount, timeline or eligibility rules.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2025/01/Tesla-Self-driving-Fremont-factory.png?resize=1200,628",
+    "imageAlt": "Musk promises HW3 owners an FSD transfer discount",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "EV",
+    "title": "Toyota bZ Woodland gets 0% APR and $1,000 off",
+    "takeaway": "Toyota is offering 0% financing for 72 months plus $1,000 holiday bonus cash on the 2026 bZ Woodland, which starts at $45,300.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/12/03/toyota-adds-1000-discount-0-apr-to-bigger-electric-suv/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Toyota-bZ-electric-SUV-offers-1.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Toyota bZ Woodland gets 0% APR and $1,000 off",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "Charging",
+    "title": "You can now vote for Superchargers in the Tesla app",
+    "takeaway": "Tesla app 4.63.0 adds Supercharger voting under Charging, then Badges, giving owners five votes every three months with no separate login.",
+    "source": "Not a Tesla App",
+    "url": "https://www.notateslaapp.com/news/5123/you-can-now-vote-for-superchargers-in-the-tesla-app",
+    "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-supercharger-voting.webp/daa77371f9312fc6dd85f7f17f4c5108/tesla-app-supercharger-voting.jpg",
+    "imageAlt": "You can now vote for Superchargers in the Tesla app",
+    "imageCredit": "Not a Tesla App"
+   },
+   {
+    "tag": "AI",
+    "title": "OpenAI keeps its models in Grok Build",
+    "takeaway": "OpenAI reversed its plan to cut off Grok Build and will keep its GPT-6 models, including Astra and Sol 6.2, available under stronger usage protections.",
+    "source": "Reuters via The Economic Times",
+    "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-reverses-plan-to-cut-spacex-owned-grok-build-access-to-its-models/articleshow/136397914.cms",
+    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1028764,resizemode-75,msid-136397914/tech/artificial-intelligence/openai-reverses-plan-to-cut-spacex-owned-grok-build-access-to-its-models.jpg",
+    "imageAlt": "OpenAI keeps its models in Grok Build",
+    "imageCredit": "Reuters via The Economic Times"
+   }
+  ]
+ },
+ {
   "date": "2026-12-03",
   "stories": [
    {
