@@ -1,7 +1,7 @@
 // Home charger picks, shared by calculator.html and chargers.html. Requires CONFIG (config.js) first.
 // Prices are what each Amazon product page showed on CHARGER_PRICE_DATE. Re-check before changing them.
 // The Associates tag lives in ONE place: CONFIG.AMAZON_TAG in config.js. Empty = links carry no tag param.
-const CHARGER_PRICE_DATE="Oct 19, 2026";
+const CHARGER_PRICE_DATE="Dec 3, 2026";
 const CHARGERS=[
  {asin:"B0CSPMC93Y",name:"ChargePoint HomeFlex",variant:"NACS, hardwired",price:549,amps:50,plug:"NACS",install:"Hardwired, so budget for an electrician",rating:"4.2",reviews:"228",
   who:"Tesla owners, and any newer EV with the NACS port",
