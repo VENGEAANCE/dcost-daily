@@ -1,4 +1,8 @@
-:root[data-theme="dark"]{--bg:#000;--p2:#141414;--p3:#262626;--t1:#fff;--t2:#ffffff99;--t3:#ffffff4d;--bd:#ffffff1a;--bdh:#ffffff33;--ac:#1d9bf0;--font:"Barlow",ui-sans-serif,system-ui,sans-serif;--d:"Barlow Semi Condensed","Barlow",ui-sans-serif,system-ui,sans-serif;--mint:#7ee2a8}
+:root[data-theme="dark"]{--bg:#000;--p2:#141414;--p3:#262626;--t1:#fff;--t2:#ffffff99;--t3:#ffffff4d;--bd:#ffffff1a;--bdh:#ffffff33;--ac:#1d9bf0;--font:"Barlow","Barlow Fallback",ui-sans-serif,system-ui,sans-serif;--d:"Barlow Semi Condensed","Barlow Semi Fallback","Barlow","Barlow Fallback",ui-sans-serif,system-ui,sans-serif;--mint:#7ee2a8}
+/* Local faces scaled to Barlow's advance widths so the web font can swap without rewrapping. */
+@font-face{font-family:"Barlow Fallback";font-style:normal;font-weight:100 500;src:local("Arial"),local("Arimo"),local("Liberation Sans");size-adjust:94.28%;ascent-override:106.06%;descent-override:21.21%;line-gap-override:0%}
+@font-face{font-family:"Barlow Fallback";font-style:normal;font-weight:600 900;src:local("Arial Bold"),local("Arimo Bold"),local("Liberation Sans Bold"),local("Arial");size-adjust:90.02%;ascent-override:111.08%;descent-override:22.22%;line-gap-override:0%}
+@font-face{font-family:"Barlow Semi Fallback";font-style:normal;font-weight:500 900;src:local("Arial Bold"),local("Arimo Bold"),local("Liberation Sans Bold"),local("Arial");size-adjust:79.28%;ascent-override:126.14%;descent-override:25.23%;line-gap-override:0%}
 *{box-sizing:border-box}img{max-width:100%;height:auto}html,body{margin:0;background:var(--bg);color:var(--t1);font:13px/20px var(--font);letter-spacing:.13px}
 a{color:inherit;text-decoration:none}.lnk{color:var(--ac)}
 .hd{position:fixed;top:0;left:0;right:0;height:64px;z-index:20;background:rgba(0,0,0,.8);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);display:flex;align-items:center;justify-content:space-between;padding:0 20px}
@@ -300,3 +304,35 @@ h1,h2,.chg-n,.res-h{overflow-wrap:anywhere}
 
 /* Distinguish inline source links from adjacent fine print. */
 .fine a{text-decoration:underline;text-underline-offset:.15em}
+
+/* Body links stay in the accent color and are underlined. Block links are at least 44px tall. */
+.lead a,.txt a,.note a,.bb a,.cg-intro a,.pk-math a,.strip a,.dt a,p a.lnk{color:var(--ac);text-decoration:underline;text-underline-offset:.15em}
+.tl li a{display:flex;align-items:center;min-height:44px;color:var(--ac);text-decoration:underline;text-underline-offset:.15em}
+.rel li a,.menu a,.side a,.fg a,.queue a,.pk-all,.src{min-height:44px}
+.rel li a,.fg a,.queue a,.pk-all{display:flex;align-items:center}
+.fg a{margin-bottom:0}
+.pk-all{box-sizing:border-box}
+
+/* One recommended charger, directly under the cost answer. The full list stays lower on the page. */
+.pick1{max-width:640px;margin:4px 0 16px;padding:16px 16px 12px;background:var(--p2);border:1px solid var(--bdh);border-radius:24px}
+.pick1-s{margin:0 0 8px;color:var(--t2);font-size:16px;line-height:1.45}
+.pick1-s b{color:var(--t1);font-weight:500}
+.pick1-a{display:flex;align-items:center;min-height:44px;color:var(--ac);font:700 15px/1.2 var(--d);letter-spacing:.04em;text-transform:uppercase;text-decoration:underline;text-underline-offset:.15em}
+.pick1 .amz-d{margin:4px 0 0}
+
+/* Same Beehiiv embed as the home page, one line of copy plus the field. Height is locked to the settled iframe. */
+.nl-line{margin:0 0 20px}
+.nl-line .nl-prompt{margin:0 0 8px}
+.nl-line .nl-embed,.nl-line .nl-embed:empty{display:block;height:100px;min-height:100px;margin:0;overflow:hidden}
+.nl-line .nl-embed iframe{height:100px!important;max-height:100px;display:block}
+.pack .nl-line{max-width:none;margin-top:16px;padding:16px 0 0;background:transparent;border:0}
+
+/* JS fills these after the stylesheet has already reserved their final space. */
+#tl{min-height:296px}
+#list.chgs{min-height:1078px}
+#pk-list{min-height:1252px}
+@media(min-width:700px){
+ #tl{min-height:212px}
+ #list.chgs{min-height:410px}
+ #pk-list{min-height:468px}
+}

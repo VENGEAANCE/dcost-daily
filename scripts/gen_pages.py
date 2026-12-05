@@ -6,7 +6,7 @@ Voice: plain, number-first, every number with its source and date. No em-dashes.
 import json, os, re, html, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://dcostdaily.com"
-ASSET_VERSION = "20261103signup"
+ASSET_VERSION = "20261205offer"
 R = json.load(open(os.path.join(ROOT, "data", "rates.json")))
 S = R["states"]
 MONTH, PRIOR = R["elec_month"], R["elec_prior_month"]
@@ -94,6 +94,52 @@ def stats(items):
     return '<div class="stats">' + "".join(f'<div class="stat"><div class="sv">{v}</div><div class="sl">{l}</div></div>' for v, l in items) + "</div>"
 def links_block(title, items):
     return f'<div class="rel"><p class="eyebrow">{title}</p><ul>' + "".join(f'<li><a href="{h}">{t}</a></li>' for h, t in items) + "</ul></div>"
+
+def _chargers():
+    src = open(os.path.join(ROOT, "chargers.js"), encoding="utf-8").read()
+    rows = []
+    for block in re.findall(r"\{asin:.*?\}", src, re.S):
+        def grab(key, block=block):
+            found = re.search(key + r':"((?:\\.|[^"])*)"', block)
+            return bytes(found.group(1), "utf-8").decode("unicode_escape") if found else None
+        price = float(re.search(r"price:([0-9.]+)", block).group(1))
+        rows.append({"asin": grab("asin"), "name": grab("name"), "variant": grab("variant"), "price": price, "plug": grab("plug")})
+    if len(rows) != 3:
+        raise SystemExit(f"expected 3 chargers, found {len(rows)}")
+    return rows
+_PICKS = _chargers()
+_PICK = next(c for c in _PICKS if c["plug"] == "NACS")
+_TAG = re.search(r'AMAZON_TAG:\s*"([^"]*)"', open(os.path.join(ROOT, "config.js"), encoding="utf-8").read()).group(1).strip()
+def _price(x):
+    return f"${x:,.2f}" if round(x, 2) != round(x) else "$" + f"{round(x):,}"
+def _amz(asin):
+    return "https://www.amazon.com/dp/" + asin + (("?tag=" + _TAG) if _TAG else "")
+def early(frame):
+    """Compact Level 2 pick plus the existing Beehiiv field, placed under the cost answer."""
+    if "\u2014" in frame or "\u2013" in frame:
+        raise SystemExit("dash in offer frame: " + frame)
+    c = _PICK
+    offer = (
+        '<aside class="pick1" aria-label="Recommended Level 2 charger">'
+        f'<p class="pick1-s">{frame}</p>'
+        f'<a class="pick1-a" href="{e(_amz(c["asin"]))}" target="_blank" rel="sponsored nofollow noopener">{e(c["name"])} · {_price(c["price"])} on Amazon</a>'
+        f'<p class="amz-d">As an Amazon Associate I earn from qualifying purchases. Prices as of {PRICE_DATE}.</p>'
+        "</aside>"
+    )
+    signup = (
+        '<section class="nl nl-line" aria-label="Newsletter">'
+        '<p class="nl-prompt">Enter your email for the weekday digest.</p>'
+        '<div class="nl-embed"></div>'
+        "</section>"
+    )
+    return offer + signup
+def insert_after_stats(body, frame):
+    """Place the offer directly after the opening cost-answer paragraph."""
+    block = early(frame)
+    end = body.find("</p>")
+    if end < 0 or "<p class=\"lead\">" not in body[:end]:
+        raise SystemExit("no cost answer to attach the offer to")
+    return body[:end + 4] + block + body[end + 4:]
 def guide_links(skip=None):
     G = [("/guides/ev-electric-bill","What an EV adds to your power bill"),("/guides/tesla-vs-hybrid-fuel-cost","Tesla vs a 51 MPG hybrid, state by state"),("/guides/level-1-vs-level-2-charging","Level 1 vs Level 2: hours per night"),("/guides/ev-charger-breaker-size","What breaker an EV charger needs"),("/guides/nema-14-50-vs-hardwired","NEMA 14-50 outlet or hardwired?"),("/guides/electricity-price-change-by-state","Where electricity got pricier this year")]
     return [g for g in G if g[0] != skip]
@@ -203,6 +249,7 @@ for ab in ORDER:
 {links_block("Go deeper", [("/ev-cost/", f"All {N} states ranked"), ("/compare/", "Tesla vs gas car matchups")] + [(f"/tesla/{t[0]}", f"Cost to charge a {t[1]} in every state") for t in TRIMS if t[0] in ("model-3-standard-rwd", "cybertruck-awd")] + guide_links()[:3])}
 {src_note()}'''
     save_mo = suv_mo - mo
+    body = insert_after_stats(body, f"Home charging is about <b>{m(save_mo)}</b> a month cheaper than a {suv[1]} MPG CR-V in {nm}.")
     title = state_title(nm, save_mo)
     desc = state_desc(nm, mo, suv_mo, save_mo)
     STATE_TITLES.append(title)
@@ -227,6 +274,8 @@ body = f'''<p class="lead"><b>{m(month(hd[3], rate(lo)))} to {m(month(hd[3], rat
 {links_block("Cost by Tesla trim", [(f"/tesla/{t[0]}", f"{t[1]}: {m(month(t[3], US_C/100))} a month at the US average") for t in TRIMS if t[5]])}
 {links_block("Guides", guide_links())}
 {src_note()}'''
+us_save = (MI / suv[1] * US_G) - month(hd[3], US_C / 100)
+body = insert_after_stats(body, f"Home charging saves about <b>{m(us_save)}</b> a month versus a {suv[1]} MPG CR-V at the US average.")
 write("/ev-cost/", "ev-cost/index.html", page("/ev-cost/", f"Cost to charge an EV in every state ({MONTH}) · dcost daily", f"Home charging cost for a Tesla in all 50 states and DC, ranked. {m(month(hd[3], rate(lo)))} a month in {S[lo]['name']} to {m(month(hd[3], rate(hi_)))} in {S[hi_]['name']} for {MI:,} miles. EIA {MONTH} prices.", "EV charging cost<br>by state", f"{MONTH} prices, all {N} ranked", body, eff=hd[3]))
 
 # ---------- trim hubs ----------
@@ -255,7 +304,8 @@ for t in [t for t in TRIMS if t[5]]:
     write(f"/tesla/{sl}", f"tesla/{sl}.html", page(f"/tesla/{sl}", f"Cost to charge a {name}: {m(usmo)} a month, every state · dcost daily", f"The 2026 {name} uses {eff:.1f} kWh per 100 miles (EPA). Charging costs {m(usmo)} a month for {MI:,} miles at the US average, from {m(month(eff, rate(lo)))} to {m(month(eff, rate(hi_)))} by state. {MONTH} EIA prices.", f"Cost to charge a<br>{name}", f"{m(usmo)} a month at the US average", body, eff=eff))
 
 # ---------- guides ----------
-def guide(sl, title, desc, h1, h1b, body):
+def guide(sl, title, desc, h1, h1b, body, frame):
+    body = insert_after_stats(body, frame)
     write(f"/guides/{sl}", f"guides/{sl}.html", page(f"/guides/{sl}", title + " · dcost daily", desc, h1, h1b, body + links_block("More guides", guide_links(f"/guides/{sl}")) + links_block("By state", [("/ev-cost/", f"All {N} states ranked")] + [(f"/ev-cost/{slug(a)}", S[a]["name"]) for a in ("CA", "TX", "FL", "NY", "WA")]) + src_note(), eff=T[HEAD][3]))
 
 # 1 power bill
@@ -270,7 +320,8 @@ guide("ev-electric-bill", f"What an EV adds to your electric bill: {1000*T[HEAD]
 {table(["Trim", "500 mi", "1,000 mi", "1,500 mi"], rows)}
 <h2 class="h2s">What that costs<span>Cheapest, middle and priciest state, 1,000 mi.</span></h2>
 {table(["State", "¢/kWh", "Model Y LR AWD", "Cybertruck"], cost)}
-<p class="txt"><b>Spotting it on the bill.</b> Most homes use several hundred kWh a month before an EV, so a Model Y can be a large share of the jump in your first bill. If your utility has tiered pricing, those extra kWh can land in a pricier tier, so the real cost per kWh can sit above your state's average. If it offers a time-of-use or EV plan, charging overnight is where the savings are.</p>''')
+<p class="txt"><b>Spotting it on the bill.</b> Most homes use several hundred kWh a month before an EV, so a Model Y can be a large share of the jump in your first bill. If your utility has tiered pricing, those extra kWh can land in a pricier tier, so the real cost per kWh can sit above your state's average. If it offers a time-of-use or EV plan, charging overnight is where the savings are.</p>''',
+ f"A Model Y adds about <b>{m(month(T[HEAD][3], US_C/100))}</b> a month at the US average when you charge it at home.")
 
 # 2 hybrid
 m3 = T["model-3-standard-rwd"]
@@ -289,7 +340,8 @@ guide("tesla-vs-hybrid-fuel-cost", f"Tesla vs a 51 MPG hybrid: who's cheaper to 
 <h2 class="h2s">State by state<span>Fuel only, 12,000 miles a year.</span></h2>
 {table(["State", "Model 3 / 100 mi", "Hybrid / 100 mi", "Tesla saves / yr"], rows)}
 <p class="txt">EIA has no weekly gas series for most states, so those use their region's average, and each state page says which. Hawaii and Alaska use the West Coast (less California) average, so check your local pump price before you trust the hybrid's win there.</p>
-<p class="txt">Fuel is only one line. Insurance, payments and maintenance usually matter more, and the <a class="lnk" href="/calculator">calculator</a> has fields for all three.</p>''')
+<p class="txt">Fuel is only one line. Insurance, payments and maintenance usually matter more, and the <a class="lnk" href="/calculator">calculator</a> has fields for all three.</p>''',
+ f"The widest gap on this page is about <b>{m(best[3] / 12)}</b> a month in {S[best[0]]['name']}.")
 
 # 3 level 1 vs 2
 day = MI * 12 / 365
@@ -306,7 +358,8 @@ guide("level-1-vs-level-2-charging", f"Level 1 vs Level 2 charging: {hrs(day/(1.
 {table(["Trim", "120V", "32A", "40A", "48A"], rows)}
 <p class="txt"><b>How these are worked out.</b> Power is amps times 240V (120V for the outlet), times about 90% for charging losses, divided by the car's EPA energy use per mile. Real numbers wobble with temperature and battery level.</p>
 <p class="txt"><b>The car sets the ceiling.</b> A 48A charger only helps if the car's onboard charger takes 48A. Some trims accept less, so check your car's spec before paying for the bigger install.</p>
-<p class="txt"><b>When 120V is enough.</b> If you drive under about 30 miles a day and park for 10+ hours, a plain outlet keeps up for a Model 3 or Model Y. A Cybertruck needs {T['cybertruck-awd'][3]/eY:.1f}x the energy, so it struggles on 120V.</p>''')
+<p class="txt"><b>When 120V is enough.</b> If you drive under about 30 miles a day and park for 10+ hours, a plain outlet keeps up for a Model 3 or Model Y. A Cybertruck needs {T['cybertruck-awd'][3]/eY:.1f}x the energy, so it struggles on 120V.</p>''',
+ f"A Level 2 charger brings a Model Y down to <b>{hrs(day/(48*0.24*0.9/(eY/100)))}</b> a night.")
 
 # 4 breaker
 rows = [[f"{a}A", f"{int(a*1.25)}A", f"{a*0.24:.1f} kW", f"{a*0.24*0.9/(eY/100):.0f} mi"] for a in (16, 24, 32, 40, 48)]
@@ -317,7 +370,8 @@ guide("ev-charger-breaker-size", "EV charger breaker size: 40A needs 50A, 48A ne
 <h2 class="h2s">Amps, breaker, speed<span>Speed shown for a {T[HEAD][1]}.</span></h2>
 {table(["Charging", "Breaker", "Power", "Miles / hr"], rows)}
 <p class="txt"><b>Panel space comes first.</b> A 60A circuit is a big ask for an older 100A panel. If yours is tight, a charger set to 32A or 40A, or one with load management, can avoid a panel upgrade. Most hardwired chargers, including the ChargePoint and Emporia picks below, let the installer set the current to match the breaker.</p>
-<p class="txt"><b>Who decides.</b> Your electrician and local code do, not this page. Wire size depends on distance and conduit, and many towns want a permit. Use the table to ask for the right quote.</p>''')
+<p class="txt"><b>Who decides.</b> Your electrician and local code do, not this page. Wire size depends on distance and conduit, and many towns want a permit. Use the table to ask for the right quote.</p>''',
+ "The 48A Level 2 charger needs the <b>60A</b> breaker in that table.")
 
 # 5 14-50
 guide("nema-14-50-vs-hardwired", "NEMA 14-50 outlet or hardwired EV charger? 40A vs 48A", "A NEMA 14-50 outlet on a 50A breaker tops out at 40A of charging. Hardwiring a charger on a 60A circuit allows 48A. Here's the speed difference for every Tesla and when each choice makes sense.",
@@ -327,7 +381,8 @@ guide("nema-14-50-vs-hardwired", "NEMA 14-50 outlet or hardwired EV charger? 40A
 <p class="txt"><b>Pick the outlet if</b> you already have a 14-50 in the garage, you rent, or you might take the charger with you. The Grizzl-E pick below plugs straight in. Overnight, 40A refills a typical day's driving in under an hour.</p>
 <p class="txt"><b>Hardwire if</b> you're running a new circuit anyway, the car accepts 48A, or the charger is outside. Fewer connections to wear out, and a hardwired unit can be set to whatever your panel can spare.</p>
 <p class="txt"><b>One gotcha.</b> Newer editions of the electrical code require GFCI protection on 240V garage outlets. Some chargers have their own ground fault detection and can nuisance trip a GFCI breaker. Ask your electrician which way your local code goes before you pick.</p>
-<p class="txt">Either way the speed gap matters less than people think: at {day:.0f} miles a day, both finish long before morning. <a class="lnk" href="/guides/ev-charger-breaker-size">Breaker sizes for every charger</a>.</p>''')
+<p class="txt">Either way the speed gap matters less than people think: at {day:.0f} miles a day, both finish long before morning. <a class="lnk" href="/guides/ev-charger-breaker-size">Breaker sizes for every charger</a>.</p>''',
+ f"Hardwiring is the <b>48A</b> choice here, about {48*0.24*0.9/(eY/100):.0f} miles an hour on a Model Y.")
 
 # 6 yoy
 yo = sorted(ORDER, key=lambda a: -pct(S[a]["cents"], S[a]["cents_prior"]))
@@ -340,7 +395,8 @@ guide("electricity-price-change-by-state", f"Electricity prices rose in {len(up)
 {stats([(f"{pct(US_C, R['us_cents_prior']):+.1f}%", "US average, year over year"), (str(len(up)), f"of {N} states went up"), (f"{pct(S[top]['cents'], S[top]['cents_prior']):+.1f}%", S[top]["name"]), (m2(month(eY, US_C/100) - month(eY, R['us_cents_prior']/100)), "more a month, Model Y, US avg")])}
 <h2 class="h2s">Every state, biggest rise first<span>Monthly change for a {T[HEAD][1]}, {MI:,} mi.</span></h2>
 {table(["State", PRIOR, MONTH, "Change", "Model Y / mo"], rows)}
-<p class="txt">These are July numbers, peak air conditioning season, and summer prices run higher than the yearly average in most states. Compare July to July, not July to your January bill.</p>''')
+<p class="txt">These are July numbers, peak air conditioning season, and summer prices run higher than the yearly average in most states. Compare July to July, not July to your January bill.</p>''',
+ f"A Model Y at the US average costs <b>{m2(month(eY, US_C/100) - month(eY, R['us_cents_prior']/100))}</b> more a month than in {PRIOR}.")
 
 # EV vs gas matchups, city pages, hub and the calculator vehicle list (added 2026-10-20)
 exec(open(os.path.join(ROOT, "scripts", "gen_compare.py"), encoding="utf-8").read())

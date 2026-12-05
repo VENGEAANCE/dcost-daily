@@ -156,6 +156,7 @@ for psl, ev, gs, alts in PAIRS:
     PAIR_TITLES.append(title)
     ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "EV vs gas", "item": BASE + "/compare/"}, {"@type": "ListItem", "position": 2, "name": f"{en} vs {gn}", "item": f"{BASE}/compare/{psl}"}]}
     h1b = (f"{m(sv)} a month cheaper to fuel" if sv > 0 else f"the {gsh} is {m(-sv)} a month cheaper")
+    body = insert_after_stats(body, f"Home charging saves about <b>{m(sv)}</b> a month versus the {gsh} at US average prices.")
     write(f"/compare/{psl}", f"compare/{psl}.html", page(f"/compare/{psl}", title, desc, f"{en}<br>vs {gn}", h1b, body, on="/compare/", jsld=ld, eff=ekwh(ev)))
 assert len(PAIR_TITLES) == len(PAIRS) and len(set(PAIR_TITLES)) == len(PAIRS), "compare titles must be unique"
 
@@ -206,6 +207,7 @@ for csl, cn, ab, c, em, gm, svy in city_rows:
     ], 140, 155, cn + " description", PADS)
     CITY_TITLES.append(title)
     ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "EV vs gas", "item": BASE + "/compare/"}, {"@type": "ListItem", "position": 2, "name": cn, "item": f"{BASE}/ev-vs-gas/{csl}"}]}
+    body = insert_after_stats(body, f"Home charging saves about <b>{m(svm)}</b> a month in {cn} versus a RAV4 Hybrid.")
     write(f"/ev-vs-gas/{csl}", f"ev-vs-gas/{csl}.html", page(f"/ev-vs-gas/{csl}", title, desc, f"EV vs gas<br>in {cn}", f"{m2(c['usd'])} gas, {S[ab]['cents']:.2f}¢ power", body, on="/compare/", jsld=ld, eff=ekwh(ref[1])))
 assert len(CITY_TITLES) == len(CITIES) and len(set(CITY_TITLES)) == len(CITIES), "city titles must be unique"
 
@@ -236,6 +238,7 @@ body = f'''<p class="lead"><b>{m(lo_p[7]*12)} to {m(hi_p[7]*12)} a year.</b> Tha
 {links_block("By city (local gas, state power)", [(f"/ev-vs-gas/{x[0]}", f"{x[1]}: {m2(x[3]['usd'])} gas, Model Y saves {m(x[6])} a year vs a RAV4 Hybrid") for x in sorted(city_rows, key=lambda x: -x[6])])}
 {links_block("By state", [("/ev-cost/", f"All {N} states ranked")] + guide_links()[:2])}
 {src_note_pair([p[4] for p in pair_rows])}'''
+body = insert_after_stats(body, f"Home charging saves about <b>{m(lo_p[7])}</b> to <b>{m(hi_p[7])}</b> a month across these matchups.")
 write("/compare/", "compare/index.html", page("/compare/", hub_title, hub_desc, "Tesla vs gas", f"{len(PAIRS)} matchups, real prices", body, on="/compare/", eff=T[HEAD][3]))
 
 # ---------- calculator vehicle list ----------

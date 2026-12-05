@@ -35,6 +35,7 @@ window.onToday=function(day){
   $("q").innerHTML=S.map((s,i)=>`<li class="${read.has(i)?"done":i===next?"next":""}" style="--c:${tagc(s.tag)}"><a href="#s${i+1}"><i>${read.has(i)?"\u2713":pad(i)}</i><span>${esc(s.title)}</span></a></li>`).join("");
   const pct=N?Math.round(n/N*100):0;$("pct").innerHTML=pct+"<small>%</small>";$("pack").classList.toggle("full",n===N);
   $("left").textContent=n===N?"All caught up":(N-n)+(N-n===1?" story":" stories");
+  const nl=$("caught-nl");if(nl){const show=n===N;if(nl.hidden===show){nl.hidden=!show;if(show)document.dispatchEvent(new Event("fullcharge:signup"))}}
   const go=$("go");if(n===0){go.textContent="Start charging";go.href="#s1"}else if(n<N){go.textContent="Keep charging";go.href="#s"+(next+1)}else{go.textContent="Read the archive";go.href="/archive"}
   const r=$("resume");if(n>0&&n<N){r.hidden=false;r.innerHTML="Closed the tab? We kept your place. <b>Next up: story "+pad(next)+".</b>"}else if(n===N){r.hidden=false;r.innerHTML="<b>Charged.</b> Same time tomorrow."}else r.hidden=true;
   cards.forEach((c,i)=>c.classList.toggle("read",read.has(i)));
