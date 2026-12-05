@@ -11,6 +11,7 @@ R = json.load(open(os.path.join(ROOT, "data", "rates.json")))
 S = R["states"]
 MONTH, PRIOR = R["elec_month"], R["elec_prior_month"]
 GW = datetime.date.fromisoformat(R["gas_week"]); GWEEK = f"{GW:%b} {GW.day}, {GW.year}"
+YEAR = str(GW.year)
 US_C, US_G = R["us_cents"], R["us_gas"]
 ESRC, GSRC = R["elec_source"], R["gas_source"]
 PRICE_DATE = re.search(r'CHARGER_PRICE_DATE="([^"]+)"', open(os.path.join(ROOT, "chargers.js"), encoding="utf-8").read()).group(1)
@@ -97,6 +98,54 @@ def guide_links(skip=None):
     G = [("/guides/ev-electric-bill","What an EV adds to your power bill"),("/guides/tesla-vs-hybrid-fuel-cost","Tesla vs a 51 MPG hybrid, state by state"),("/guides/level-1-vs-level-2-charging","Level 1 vs Level 2: hours per night"),("/guides/ev-charger-breaker-size","What breaker an EV charger needs"),("/guides/nema-14-50-vs-hardwired","NEMA 14-50 outlet or hardwired?"),("/guides/electricity-price-change-by-state","Where electricity got pricier this year")]
     return [g for g in G if g[0] != skip]
 
+# Titles 50-59 characters (under 60) and descriptions 140-155, so the dollar
+# figure and the data month survive Google's snippet trim. Every dollar uses
+# the same m()/m2() rounding as the page body. Refuse a "Save" line the rates
+# do not support.
+def art(name):
+    """a/an for model names. Same cases as the calculator (an RX, an F-150, an E 350, an X5)."""
+    return ("an " if re.match(r"^(?:[AEIOU]|X\d|RX|F-|E )", name) else "a ") + name
+def place_name(nm):
+    return "the District of Columbia" if nm == "District of Columbia" else nm
+def clip_copy(options, lo, hi, what, pads=()):
+    """First option whose length falls in [lo, hi]. A short option may take one true suffix."""
+    for s in options:
+        if "\u2014" in s or "\u2013" in s:
+            raise SystemExit(f"dash in {what}: {s}")
+        if lo <= len(s) <= hi:
+            return s
+        if pads and len(s) < lo:
+            for p in pads:
+                t = s + p
+                if lo <= len(t) <= hi:
+                    return t
+    detail = ", ".join(str(len(s)) for s in options)
+    raise SystemExit(f"{what}: no copy in {lo}-{hi} chars ({detail})")
+PADS = (" Fuel only.", " Home charging only.", " At 1,000 miles a month.", " Figures use 1,000 miles a month.")
+def state_title(nm, save):
+    if save <= 0:
+        raise SystemExit(f"{nm}: home charging does not beat a 30 MPG CR-V, so a Save title would be false")
+    sav = m(save)
+    return clip_copy([
+        f"{nm} EV vs Gas Cost {YEAR}: Save ~{sav}/Month Charging at Home",
+        f"{nm} EV vs Gas Cost {YEAR}: Save ~{sav}/mo Charging at Home",
+        f"{nm} EV vs Gas {YEAR}: Save ~{sav}/mo Charging at Home",
+        f"{nm} EV vs Gas Cost {YEAR}: Save ~{sav}/Month at Home",
+        f"{nm} EV vs Gas Cost {YEAR}: Save ~{sav}/mo at Home",
+        f"{nm} EV vs Gas {YEAR}: Save ~{sav}/mo at Home",
+        f"{nm} EV vs Gas {YEAR}: Save ~{sav}/mo",
+    ], 50, 59, nm + " title")
+def state_desc(nm, mo, gas, save):
+    p, a, b, s = place_name(nm), m(mo), m(gas), m(save)
+    return clip_copy([
+        f"Save ~{s}/mo charging a Model Y at home in {p}: {a} vs {b} in gas for a 30 MPG Honda CR-V, 1,000 miles. EIA {MONTH} power, gas week of {GWEEK}.",
+        f"Save ~{s}/mo in {p}: a Model Y is {a}/mo to charge at home vs {b} in gas for a 30 MPG CR-V. EIA {MONTH} power, gas week of {GWEEK}.",
+        f"{nm} home charging saves ~{s}/mo. A Model Y costs {a}/mo vs {b} in gas for a 30 MPG Honda CR-V (1,000 miles). EIA {MONTH}, gas week of {GWEEK}.",
+        f"A Model Y costs {a}/mo to charge at home in {p} vs {b} in gas for a 30 MPG Honda CR-V. Save ~{s}/mo, 1,000 miles. EIA {MONTH} prices.",
+        f"{nm}: a Model Y is {a}/mo to charge at home vs {b} for a 30 MPG Honda CR-V. Save ~{s}/mo. EIA {MONTH} electricity prices.",
+        f"Model Y charging in {p} is {a}/mo vs {b} in gas for a 30 MPG CR-V. Save ~{s}/mo on 1,000 miles. EIA {MONTH}.",
+    ], 140, 155, nm + " description", PADS)
+
 pages = []  # (path, file)
 import sys as _s; _s.path.insert(0, os.path.join(ROOT, "scripts")); from vehicles import PAIRS as _PAIRS, NAMES as _NAMES
 def write(path, f, doc):
@@ -106,6 +155,7 @@ def write(path, f, doc):
 
 # ---------- state pages ----------
 hy = GAS[0]; suv = GAS[3]
+STATE_TITLES = []
 for ab in ORDER:
     st = S[ab]; nm = st["name"]; r = rate(ab); c = st["cents"]; g = st["gas"]["usd"]
     hd = T[HEAD]; mo = month(hd[3], r); rk = RANK[ab]
@@ -152,10 +202,14 @@ for ab in ORDER:
 {links_block(nb_title, nbl)}
 {links_block("Go deeper", [("/ev-cost/", f"All {N} states ranked"), ("/compare/", "Tesla vs gas car matchups")] + [(f"/tesla/{t[0]}", f"Cost to charge a {t[1]} in every state") for t in TRIMS if t[0] in ("model-3-standard-rwd", "cybertruck-awd")] + guide_links()[:3])}
 {src_note()}'''
-    title = f"Cost to charge a Tesla in {nm}: {m(mo)} a month ({MONTH}) · dcost daily"
-    desc = f"{nm} homes paid {c:.2f}¢/kWh in {MONTH} (EIA), {ordinal(rk)} cheapest of {N}. A {hd[1]} costs {m(mo)} a month for {MI:,} miles vs {m(suv_mo)} in gas for a {suv[1]} MPG SUV. Every trim listed."
+    save_mo = suv_mo - mo
+    title = state_title(nm, save_mo)
+    desc = state_desc(nm, mo, suv_mo, save_mo)
+    STATE_TITLES.append(title)
     ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "EV cost by state", "item": BASE + "/ev-cost/"}, {"@type": "ListItem", "position": 2, "name": nm, "item": f"{BASE}/ev-cost/{slug(ab)}"}]}
     write(f"/ev-cost/{slug(ab)}", f"ev-cost/{slug(ab)}.html", page(f"/ev-cost/{slug(ab)}", title, desc, f"Charging a Tesla in {nm}", f"{m(mo)} a month at {c:.2f}¢ per kWh", body, jsld=ld, eff=hd[3]))
+assert len(STATE_TITLES) == N and len(set(STATE_TITLES)) == N, "state titles must be unique"
+assert all(len(t) < 60 for t in STATE_TITLES)
 
 # ---------- hub ----------
 hd = T[HEAD]
@@ -294,3 +348,41 @@ exec(open(os.path.join(ROOT, "scripts", "gen_compare.py"), encoding="utf-8").rea
 # URL list
 open(os.path.join(ROOT, "data", "pages.txt"), "w").write("\n".join(BASE + p for p, _ in pages) + "\n")
 print(len(pages), "pages generated")
+
+def set_head(filename, title, desc):
+    fp = os.path.join(ROOT, filename)
+    doc = open(fp, encoding="utf-8").read()
+    doc, n = re.subn(r"<title>.*?</title>", "<title>" + e(title) + "</title>", doc, count=1, flags=re.S)
+    if n != 1:
+        raise SystemExit("title replace failed: " + filename)
+    doc, n = re.subn(r'<meta name="description" content="[^"]*">', '<meta name="description" content="' + e(desc) + '">', doc, count=1)
+    if n != 1:
+        raise SystemExit("description replace failed: " + filename)
+    if "\u2014" in (title + desc) or "\u2013" in (title + desc):
+        raise SystemExit("dash in snippet: " + filename)
+    open(fp, "w", encoding="utf-8").write(doc)
+
+def refresh_archive():
+    """Keep /archive indexable: it already ranks, and the snippet should say what the list is."""
+    digests = json.load(open(os.path.join(ROOT, "data", "digests.json"), encoding="utf-8"))
+    dates = sorted(d["date"][:10] for d in digests)
+    newest = datetime.date.fromisoformat(dates[-1])
+    oldest = datetime.date.fromisoformat(dates[0])
+    label = f"{newest:%B} {newest.year}"
+    short = f"{newest:%b} {newest.day}, {newest.year}"
+    old = f"{oldest:%b} {oldest.day}, {oldest.year}"
+    title = clip_copy([
+        f"Tesla, EV and AI News Archive, Updated {label}",
+        f"Tesla, EV and AI Digest Archive ({label})",
+        f"Daily Tesla, EV and AI News Archive ({label})",
+        f"Tesla, EV and AI News Archive ({short})",
+    ], 50, 59, "archive title")
+    desc = clip_copy([
+        f"Every past dcost daily digest of Tesla, EV and AI news, newest first. One line per story with the source, from {short} back to {old}.",
+        f"Past dcost daily digests of Tesla, EV and AI news, newest first. Each weekday is one line per story with its source, {old} through {short}.",
+        f"Archive of dcost daily: Tesla, EV and AI news from {old} to {short}, newest first, one line per story with the source.",
+    ], 140, 155, "archive description", PADS)
+    set_head("archive.html", title, desc)
+    print("archive snippet:", len(title), title)
+
+refresh_archive()
