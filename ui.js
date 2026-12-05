@@ -57,7 +57,7 @@ const current=location.pathname.replace(/\/$/,"")||"/";
 document.querySelectorAll(".menu a,.side a").forEach(a=>{if(!a.hash&&(a.pathname.replace(/\/$/,"")||"/")===current)a.setAttribute("aria-current","page")});
 const main=document.querySelector(".main");if(main){main.id="main-content";main.setAttribute("role","main");main.tabIndex=-1;const skip=document.createElement("a");skip.className="skip";skip.href="#main-content";skip.textContent="Skip to content";document.body.prepend(skip)}})();
 // Footer disclosure: static HTML carries the Associates line; swap to the fallback if AMAZON_TAG is ever emptied.
-(function(){const tagged=!!((CONFIG.AMAZON_TAG||"").trim());if(tagged)return;addEventListener("DOMContentLoaded",()=>{const dt=typeof CHARGER_PRICE_DATE!=="undefined"?CHARGER_PRICE_DATE:"Oct 19, 2026";
+(function(){const tagged=!!((CONFIG.AMAZON_TAG||"").trim());if(tagged)return;addEventListener("DOMContentLoaded",()=>{const dt=typeof CHARGER_PRICE_DATE!=="undefined"?CHARGER_PRICE_DATE:"Dec 3, 2026";
  document.querySelectorAll(".amz-f").forEach(p=>p.textContent="Some links may become affiliate links. Prices as of "+dt+".")})})();
 // Full Charge: savings are mint only when the EV actually saves money (calculator card 04).
 (function(){const sv=document.getElementById("sv");if(!sv||!("MutationObserver" in window))return;const t=()=>sv.classList.toggle("neg",sv.textContent.trim().startsWith("-"));new MutationObserver(t).observe(sv,{childList:true,characterData:true,subtree:true});t()})();

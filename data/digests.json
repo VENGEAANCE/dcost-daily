@@ -1,5 +1,830 @@
 [
  {
+  "date": "2026-12-04",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla starts its driver assistance rollout in China",
+    "takeaway": "Tesla began pushing its FSD-based Tesla Assisted Driving software to Chinese owners on Dec. 4 and dropped Enhanced Autopilot from its China site, with activation expected in two to six weeks.",
+    "source": "CarNewsChina",
+    "url": "https://carnewschina.com/2026/12/04/tesla-starts-pushing-its-fsd-based-driver-assistance-to-owners-in-china-pulls-eap-from-its-website/",
+    "image": "https://carnewschina.com/wp-content/uploads/2026/12/e59bbee78987-29-e1796380888450.png",
+    "imageAlt": "Tesla starts its driver assistance rollout in China",
+    "imageCredit": "CarNewsChina"
+   },
+   {
+    "tag": "Tesla",
+    "title": "Musk promises HW3 owners an FSD transfer discount",
+    "takeaway": "Musk said HW3 owners who bought FSD will get a discount to move it to a newer Tesla, but gave no amount, timeline or eligibility rules.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2025/01/Tesla-Self-driving-Fremont-factory.png?resize=1200,628",
+    "imageAlt": "Musk promises HW3 owners an FSD transfer discount",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "EV",
+    "title": "Toyota bZ Woodland gets 0% APR and $1,000 off",
+    "takeaway": "Toyota is offering 0% financing for 72 months plus $1,000 holiday bonus cash on the 2026 bZ Woodland, which starts at $45,300.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/12/03/toyota-adds-1000-discount-0-apr-to-bigger-electric-suv/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Toyota-bZ-electric-SUV-offers-1.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Toyota bZ Woodland gets 0% APR and $1,000 off",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "Charging",
+    "title": "You can now vote for Superchargers in the Tesla app",
+    "takeaway": "Tesla app 4.63.0 adds Supercharger voting under Charging, then Badges, giving owners five votes every three months with no separate login.",
+    "source": "Not a Tesla App",
+    "url": "https://www.notateslaapp.com/news/5123/you-can-now-vote-for-superchargers-in-the-tesla-app",
+    "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-supercharger-voting.webp/daa77371f9312fc6dd85f7f17f4c5108/tesla-app-supercharger-voting.jpg",
+    "imageAlt": "You can now vote for Superchargers in the Tesla app",
+    "imageCredit": "Not a Tesla App"
+   },
+   {
+    "tag": "AI",
+    "title": "OpenAI keeps its models in Grok Build",
+    "takeaway": "OpenAI reversed its plan to cut off Grok Build and will keep its GPT-6 models, including Astra and Sol 6.2, available under stronger usage protections.",
+    "source": "Reuters via The Economic Times",
+    "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-reverses-plan-to-cut-spacex-owned-grok-build-access-to-its-models/articleshow/136397914.cms",
+    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1028764,resizemode-75,msid-136397914/tech/artificial-intelligence/openai-reverses-plan-to-cut-spacex-owned-grok-build-access-to-its-models.jpg",
+    "imageAlt": "OpenAI keeps its models in Grok Build",
+    "imageCredit": "Reuters via The Economic Times"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla drops its AI4.5 self-driving chip",
+    "takeaway": "Tesla reportedly scrapped the AI4.5 computer because its memory could not move data fast enough for self-driving, and is eyeing Intel as a backup chipmaker.",
+    "source": "TrendForce",
+    "url": "https://www.trendforce.com/news/2026/12/03/news-tesla-reportedly-scraps-ai4-5-over-memory-bottlenecks-eyes-intel-foundry-backup-amid-terafab-delays/",
+    "image": "https://img.trendforce.com/blog/wp-content/uploads/2026/07/02184636/Elon-Musk-Optimus-20260702_-624x468.jpg",
+    "imageAlt": "Tesla drops its AI4.5 self-driving chip",
+    "imageCredit": "TrendForce"
+   },
+   {
+    "tag": "EV",
+    "title": "EVs outsell gas cars in the EU over a full year",
+    "takeaway": "Fully electric cars took 23% of EU new-car registrations in the 12 months to October, edging out petrol at 22% for the first time, per Ember.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/02/Tesla-Model-Y-Standard-AWD.jpg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "EVs outsell gas cars in the EU over a full year",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "EV",
+    "title": "Toyota Highlander EV gets 315 miles of range",
+    "takeaway": "Toyota's first three-row EV will be built in Kentucky with batteries from its North Carolina plant and an estimated 315-mile range.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/12/02/toyota-highlander-ev-315-miles-range-us-made-batteries/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Toyota-Highlander-EV-US-batteries.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Toyota Highlander EV gets 315 miles of range",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "AI",
+    "title": "Motional robotaxis go driverless on Uber in Las Vegas",
+    "takeaway": "Uber riders in Las Vegas can now be matched with a fully driverless Hyundai Ioniq 5 robotaxi at no extra cost.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/motional-las-vegas.jpg?resize=1200,800",
+    "imageAlt": "Motional robotaxis go driverless on Uber in Las Vegas",
+    "imageCredit": "TechCrunch"
+   },
+   {
+    "tag": "xAI",
+    "title": "Grok Bot adds small business connectors",
+    "takeaway": "xAI added QuickBooks, Gusto, Shopify, HubSpot and more so Grok Bots can handle bookkeeping, sales and marketing work directly.",
+    "source": "Grok",
+    "url": "https://grok.com/news/grok-bot-small-business-connectors",
+    "image": "https://grok.com/grok-marketing-site/images/news-covers/grok/grok-bot-small-business-connectors-006f7ff8.png",
+    "imageAlt": "Grok Bot adds small business connectors",
+    "imageCredit": "Grok"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla sets a Dec. 10 Cybercab launch in Miami",
+    "takeaway": "Tesla's Robotaxi account teased Cybercab Miami for 12/10, which would make Miami the first city outside Texas to get the purpose-built two-seater.",
+    "source": "Teslarati",
+    "url": "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/",
+    "image": "https://www.teslarati.com/wp-content/uploads/2026/05/tesla-cybertruck-towing-cybercab-1000x600.jpg",
+    "imageAlt": "Tesla sets a Dec. 10 Cybercab launch in Miami",
+    "imageCredit": "Teslarati"
+   },
+   {
+    "tag": "Tesla",
+    "title": "Tesla opens its first V4 Superchargers in South Korea",
+    "takeaway": "Sixteen 500 kW V4 stalls opened at an expressway rest area and are open to other EV brands, though no Tesla sold in Korea can use the full output yet.",
+    "source": "Automotive World",
+    "url": "https://www.automotiveworld.com/news/tesla-opens-its-first-v4-superchargers-in-south-korea/",
+    "image": "https://media.automotiveworld.com/app/uploads/2026/12/01114630/tesla-superchargers-in-korea-offic-e1796125609413.jpg",
+    "imageAlt": "Tesla opens its first V4 Superchargers in South Korea",
+    "imageCredit": "Automotive World"
+   },
+   {
+    "tag": "EV",
+    "title": "Lucid Gravity drives 623 miles on one charge",
+    "takeaway": "The Gravity set a Guinness World Record for the longest journey by an electric SUV on a single charge, covering 1,002 km without stopping.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Lucid-Gravity-electric-SUV-range-record.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Lucid Gravity drives 623 miles on one charge",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "Charging",
+    "title": "Xcel pays EV drivers to charge off-peak at home",
+    "takeaway": "Xcel's new Charging Perks program pays $50 to sign up plus a $25 or $75 yearly bill credit for letting it shift home charging to low-demand hours.",
+    "source": "Xcel Energy",
+    "url": "https://newsroom.xcelenergy.com/news/xcel-energy-launches-program-to-reward-electric-vehicle-owners-for-off-peak-charging",
+    "image": "https://iprsoftwaremedia.com/418/files/202612/1aefbe519f6ae2823d57c40b373ef4fe/6b0efaf63d6332e07f31d387_Xcel%20EV-4375-smaller/Xcel%20EV-4375-smaller_thmb.jpg?v=70a90bc5-4a72-4897-a8ca-eb9c9f141783",
+    "imageAlt": "Xcel pays EV drivers to charge off-peak at home",
+    "imageCredit": "Xcel Energy"
+   },
+   {
+    "tag": "SpaceX",
+    "title": "Starlink will deorbit about 1,000 satellites",
+    "takeaway": "Starlink now requires every satellite to keep continuous ground contact and is steering about 1,000 into controlled reentries over open ocean.",
+    "source": "TeslaNorth",
+    "url": "https://teslanorth.com/2026/12/01/starlink-deorbit-1000-satellites-safety-rule/",
+    "image": "https://cdn.teslanorth.com/wp-content/uploads/2024/12/starlink-satellites-hero.jpeg",
+    "imageAlt": "Starlink will deorbit about 1,000 satellites",
+    "imageCredit": "TeslaNorth"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla warns drivers who skip the Supercharger waitlist",
+    "takeaway": "Drivers who plug in at a busy site without joining the virtual queue now get a warning that repeat violations may restrict their access, as the waitlist reaches 300 locations.",
+    "source": "Not a Tesla App",
+    "url": "https://www.notateslaapp.com/news/5105/what-happens-if-you-cut-in-front-of-someone-at-a-supercharger-queue",
+    "image": "https://www.notateslaapp.com/img/containers/article_images/charging/tesla-supercharger-waitlist-violation-notification.webp/4d02b6d3e4cfaae87c69c6ddb78f9151/tesla-supercharger-waitlist-violation-notification.jpg",
+    "imageAlt": "Tesla warns drivers who skip the Supercharger waitlist",
+    "imageCredit": "Not a Tesla App"
+   },
+   {
+    "tag": "Tesla",
+    "title": "Tesla opens its first Semi Megacharger in North Carolina",
+    "takeaway": "A new two-stall site in Charlotte gives Tesla Semi fleets a place to charge in the state, following new Megachargers in Texas and Illinois this fall.",
+    "source": "TeslaNorth",
+    "url": "https://teslanorth.com/2026/11/30/tesla-semi-first-north-carolina-megacharger-charlotte/",
+    "image": "https://cdn.teslanorth.com/wp-content/uploads/2026/11/tesla-semi-megacharger-charlotte-north-carolina-1200x675.jpg",
+    "imageAlt": "Tesla opens its first Semi Megacharger in North Carolina",
+    "imageCredit": "TeslaNorth"
+   },
+   {
+    "tag": "EV",
+    "title": "BMW delivers the first new i3 sedans",
+    "takeaway": "The first Neue Klasse i3 sedans went to customers in Munich, and U.S. deliveries are scheduled to start next quarter.",
+    "source": "InsideEVs",
+    "url": "https://insideevs.com/news/817311/bmw-i3-first-deliveries-us-next/",
+    "image": null,
+    "imageAlt": "BMW delivers the first new i3 sedans",
+    "imageCredit": "InsideEVs"
+   },
+   {
+    "tag": "EV",
+    "title": "New charger with a built-in battery skips grid upgrades",
+    "takeaway": "ZOE's Z BOX-EV pairs a 218.88 kWh battery with 180 kW fast charging, so sites with as little as a 30 kVA grid hookup can offer DC fast charging.",
+    "source": "pv magazine",
+    "url": "https://www.pv-magazine.com/2026/12/01/zoe-energy-storage-unveils-battery-integrated-ev-charger-for-grid-constrained-locations/",
+    "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Z-BOX-product-photo-scaled.png",
+    "imageAlt": "New charger with a built-in battery skips grid upgrades",
+    "imageCredit": "pv magazine"
+   },
+   {
+    "tag": "AI",
+    "title": "Cursor is now Grok Build",
+    "takeaway": "SpaceXSI is folding Cursor into the Grok brand as the Grok Build desktop app, with the IDE, agent sessions and third-party models working as before.",
+    "source": "Grok",
+    "url": "https://grok.com/news/cursor-is-now-grok-build",
+    "image": "https://grok.com/grok-marketing-site/images/news-covers/grok/cursor-is-now-grok-build-3eebf200.png",
+    "imageAlt": "Cursor is now Grok Build",
+    "imageCredit": "Grok"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla moves to buy German machine maker EMAG for Optimus",
+    "takeaway": "A German antitrust filing shows Tesla plans to acquire assets of EMAG, whose precision machines make the gears and actuators humanoid robots need.",
+    "source": "Teslarati",
+    "url": "https://www.teslarati.com/tesla-bolster-optimus-company-acquisition-emag-germany/",
+    "image": "https://www.teslarati.com/wp-content/uploads/2026/01/elon-musk-optimus-robot-factory-mass-production-Medium.jpeg",
+    "imageAlt": "Tesla moves to buy German machine maker EMAG for Optimus",
+    "imageCredit": "Teslarati"
+   },
+   {
+    "tag": "Tesla",
+    "title": "FSD v15 reaches older AI4 Model Ys",
+    "takeaway": "Tesla is now rolling FSD v15 out to Hardware 4 Model Ys built before the Juniper refresh, even though they lack a front bumper camera.",
+    "source": "Not a Tesla App",
+    "url": "https://www.notateslaapp.com/news/5092/tesla-fsd-v15-rolls-out-to-model-ys-without-front-bumper-cameras",
+    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-v15-on-pre-juniper-model-y-without-front-bumper-camera.png/f7bfe819f9c8b0a3ab9bcc4c14f34314/fsd-v15-on-pre-juniper-model-y-without-front-bumper-camera.jpg",
+    "imageAlt": "FSD v15 reaches older AI4 Model Ys",
+    "imageCredit": "Not a Tesla App"
+   },
+   {
+    "tag": "EV",
+    "title": "XPeng speeds up charging with a free software update",
+    "takeaway": "An over-the-air update moves eligible 5C models to 6C charging, cutting a 10 to 80 percent charge from 12 minutes to about 10.7 on a fast enough charger.",
+    "source": "CarNewsChina",
+    "url": "https://carnewschina.com/2026/11/28/xpeng-to-cut-10-80-charging-time-by-11-on-existing-evs-via-over-the-air-update/",
+    "image": null,
+    "imageAlt": "XPeng speeds up charging with a free software update",
+    "imageCredit": "CarNewsChina"
+   },
+   {
+    "tag": "EV",
+    "title": "CATL unveils a 100 kWh swappable battery for bigger EVs",
+    "takeaway": "The new Choco-Swap pack claims about 700 km of CLTC range and a 99-second swap, aimed at larger passenger cars.",
+    "source": "electrive",
+    "url": "https://www.electrive.com/2026/11/27/catl-introduces-100kwh-30-swappable-battery-for-passenger-cars/",
+    "image": "https://www.electrive.com/media/2026/11/202611-catl-baic-choco-swap-station.jpg",
+    "imageAlt": "CATL unveils a 100 kWh swappable battery for bigger EVs",
+    "imageCredit": "electrive"
+   },
+   {
+    "tag": "EV",
+    "title": "Japan's EV subsidy money runs out",
+    "takeaway": "Japan stopped taking EV subsidy applications until at least January, leaving buyers and dealers unsure what new EVs will cost.",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/japan-s-ev-subsidy-program-runs-dry-leaving-dealers-and-drivers-in-lurch",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F1%2F5%2F5%2F13485519-1-eng-GB%2F2c9448652743-photo_SXM2026111900012066.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+    "imageAlt": "Japan's EV subsidy money runs out",
+    "imageCredit": "Nikkei Asia"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-27",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla adds 29 mobile Supercharger stalls for Thanksgiving",
+    "takeaway": "The temporary stalls at busy California and Arizona sites add to 1,027 permanent US stalls Tesla opened over the last 56 days.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/26/tesla-deploys-mobile-superchargers-thanksgiving-travel/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/tesla-mobile-supercharger-firebaugh.jpg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Tesla adds 29 mobile Supercharger stalls for Thanksgiving",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "Tesla",
+    "title": "Tesla nearly doubles its Dallas Robotaxi zone",
+    "takeaway": "The service area grew from about 82 to roughly 150 square miles, and Tesla says more cars and lower fares are coming.",
+    "source": "Not a Tesla App",
+    "url": "https://www.notateslaapp.com/news/5081/tesla-nearly-doubles-dallas-robotaxi-service-area",
+    "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-dallas-robotaxi-geofence-expansion-nov-25-2026.webp/d4ea7923704d2aa5e9e801d18e4ebf54/tesla-dallas-robotaxi-geofence-expansion-nov-25-2026.jpg",
+    "imageAlt": "Tesla nearly doubles its Dallas Robotaxi zone",
+    "imageCredit": "Not a Tesla App"
+   },
+   {
+    "tag": "Tesla",
+    "title": "Teslas can now precondition the battery on demand",
+    "takeaway": "Software update 2026.44.3.1 lets owners warm the battery manually before fast charging, which helps at third-party stations.",
+    "source": "Drive Tesla",
+    "url": "https://driveteslacanada.ca/news/tesla-2026-44-3-1-manual-battery-preconditioning/",
+    "image": "https://driveteslacanada.ca/wp-content/uploads/2026/11/su_2026-44-3-1_manual-battery-preconditioning.png",
+    "imageAlt": "Teslas can now precondition the battery on demand",
+    "imageCredit": "Drive Tesla"
+   },
+   {
+    "tag": "EV",
+    "title": "Suzuki revives the Ignis as a small, low-cost EV",
+    "takeaway": "The city car uses a 26 kWh LFP battery and a 91 hp motor, with European sales starting in summer 2027.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/25/suzuki-revives-ignis-low-cost-global-ev-images/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Suzuki-Ignis-EV.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Suzuki revives the Ignis as a small, low-cost EV",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "AI",
+    "title": "Volvo starts training humanoid robots for its factory",
+    "takeaway": "Two Hexagon AEON humanoids are learning parts placement at Volvo's Ghent plant ahead of a larger pilot in early 2027.",
+    "source": "The Next Web",
+    "url": "https://thenextweb.com/news/volvo-humanoid-robots-hexagon-aeon-ghent",
+    "image": "https://media.thenextweb.com/2026/11/volvo-aeon-humanoid-robot-ghent-training.jpg",
+    "imageAlt": "Volvo starts training humanoid robots for its factory",
+    "imageCredit": "The Next Web"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-26",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "EU delays its Tesla FSD meeting to December 15",
+    "takeaway": "The EU committee that could approve Tesla Assisted Driving bloc-wide moved its meeting from December 1 to December 15, and a meeting does not guarantee a vote.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2025/12/Tesla-Full-Self-Driving-.png?resize=1200,628",
+    "imageAlt": "EU delays its Tesla FSD meeting to December 15",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "SpaceX",
+    "title": "FCC clears SpaceX for 1 million AI data center satellites",
+    "takeaway": "The FCC gave SpaceX conditional approval for its Starmind orbital data center constellation, with seven years to launch the first satellite and 14 years to finish.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/10/space-tesla-cybertruck.jpg?resize=1200,801",
+    "imageAlt": "FCC clears SpaceX for 1 million AI data center satellites",
+    "imageCredit": "TechCrunch"
+   },
+   {
+    "tag": "EV",
+    "title": "IONNA cuts fast charging to $0.20/kWh for Thanksgiving",
+    "takeaway": "IONNA halved prices at all its US DC fast chargers to $0.20 per kWh plus tax through November 29, with no code needed.",
+    "source": "InsideEVs",
+    "url": "https://insideevs.com/news/816844/ionna-charging-price-discount-thanksgiving-2026/",
+    "image": null,
+    "imageAlt": "IONNA cuts fast charging to $0.20/kWh for Thanksgiving",
+    "imageCredit": "InsideEVs"
+   },
+   {
+    "tag": "EV",
+    "title": "Kia, Lucid and VW take $10,000+ off EVs for Black Friday",
+    "takeaway": "Deals include $15,000 off the Lucid Gravity Touring, $10,000 off the Kia EV9 and Niro EV, and $10,000 off remaining 2026 VW ID.4s.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/25/kia-lucid-vw-slash-ev-prices-by-10000-black-friday/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/EV-deals-black-friday-10000.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Kia, Lucid and VW take $10,000+ off EVs for Black Friday",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "AI",
+    "title": "ChatGPT merges Chat and Work under one usage limit",
+    "takeaway": "OpenAI is rolling out a shared usage meter for Chat and Work that may make its heaviest users hit limits sooner, with Instant staying unlimited and a wider rollout in December.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
+    "imageAlt": "ChatGPT merges Chat and Work under one usage limit",
+    "imageCredit": "TechCrunch"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla keeps cars on AI4 and saves AI5 for Optimus",
+    "takeaway": "Musk said Tesla vehicles will stay on the AI4 computer, which he called enough for superhuman driving, while the next AI5 chip goes to the Optimus robot.",
+    "source": "Teslarati",
+    "url": "https://www.teslarati.com/tesla-eyes-ai5-chip-exclusive-optimus-trait-not-needed-self-driving/",
+    "image": "https://www.teslarati.com/wp-content/uploads/2026/04/tesla-ai5-chip-1000x600.jpeg",
+    "imageAlt": "Tesla keeps cars on AI4 and saves AI5 for Optimus",
+    "imageCredit": "Teslarati"
+   },
+   {
+    "tag": "SpaceX",
+    "title": "SpaceX drops $738M in rural broadband subsidies",
+    "takeaway": "SpaceX will still connect every rural location it won under the BEAD program, with free dishes for new subscribers, but without taking the federal money.",
+    "source": "Teslarati",
+    "url": "https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/",
+    "image": "https://www.teslarati.com/wp-content/uploads/2026/10/elon-musk-spacex-hq-grok-bot-phone-1000x600.jpg",
+    "imageAlt": "SpaceX drops $738M in rural broadband subsidies",
+    "imageCredit": "Teslarati"
+   },
+   {
+    "tag": "EV",
+    "title": "VW will pay German EV owners up to €720 to stay plugged in",
+    "takeaway": "VW's Elli launches a vehicle-to-grid plan in December that pays €0.24 per plugged-in hour, up to €60 a month, with a €1,995 bidirectional home charger.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/24/vw-will-pay-ev-drivers-in-germany-up-to-e720-to-plug-in-at-home/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/B2026CW00331_large.jpg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "VW will pay German EV owners up to €720 to stay plugged in",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "EV",
+    "title": "Lucid Gravity robotaxis start driverless testing",
+    "takeaway": "Lucid, Uber and Nuro pulled the safety drivers from Gravity SUVs in the Bay Area ahead of a planned paid launch there in early 2027.",
+    "source": "InsideEVs",
+    "url": "https://insideevs.com/news/816506/lucid-gravity-robotaxis-driverless-testing/",
+    "image": null,
+    "imageAlt": "Lucid Gravity robotaxis start driverless testing",
+    "imageCredit": "InsideEVs"
+   },
+   {
+    "tag": "AI",
+    "title": "Pinterest lets parents limit AI content for teens",
+    "takeaway": "New parental controls let parents set how much AI-generated content shows up in their teen's Pinterest feed, a first among major social apps.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/01/pinterest-header.jpg?resize=1200,800",
+    "imageAlt": "Pinterest lets parents limit AI content for teens",
+    "imageCredit": "TechCrunch"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-24",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Musk says built-in Starlink could reach every Tesla",
+    "takeaway": "Musk said Starlink could be built into every Tesla model by the end of next year to keep riders online during unsupervised FSD, except in China.",
+    "source": "Teslarati",
+    "url": "https://www.teslarati.com/tesla-starlink-built-in-ai5/",
+    "image": "https://www.teslarati.com/wp-content/uploads/2026/11/tesla-fsd-v15-touchscreen-1000x600.jpg",
+    "imageAlt": "Musk says built-in Starlink could reach every Tesla",
+    "imageCredit": "Teslarati"
+   },
+   {
+    "tag": "EV",
+    "title": "BMW iX4 enters production with 428 miles of range",
+    "takeaway": "BMW's electric iX4 is now being built in Hungary and goes on sale in March 2027 with up to 428 miles of EPA range.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/23/bmws-ix4-promises-428-miles-range-and-ultra-fast-charging/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/BMW-iX4-production-launch.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "BMW iX4 enters production with 428 miles of range",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "EV",
+    "title": "Subaru adds a cheaper front-drive Uncharted EV",
+    "takeaway": "The 2027 Uncharted EV Premium FWD starts at $34,995, while the all-wheel-drive Sport and GT start at $39,795 and $43,795.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/23/subaru-cuts-ev-prices-dropping-most-distinctive-feature/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/10/Subaru-Uncharted-EV-charging.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Subaru adds a cheaper front-drive Uncharted EV",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "SpaceX",
+    "title": "Most new Starlink customers are paying less",
+    "takeaway": "Navi data shows about two-thirds of new US Starlink homes get discounts under the new dynamic pricing, some as steep as 30% to 50%.",
+    "source": "Light Reading",
+    "url": "https://www.lightreading.com/satellite/most-new-starlink-subs-can-score-better-deals-under-dynamic-pricing-model-navi",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt0ff04184643edc93/681283395faf70cfa7c1836a/Starlink_internet_dish_receiver_is_displayed_for_sale.jpg?disable=upscale&width=1200&height=630&fit=crop",
+    "imageAlt": "Most new Starlink customers are paying less",
+    "imageCredit": "Light Reading"
+   },
+   {
+    "tag": "AI",
+    "title": "Claude can now fix and approve pull requests",
+    "takeaway": "Anthropic's new Claude Ship adds beta agents that fix failing checks and merge conflicts and can approve routine code changes.",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/STKB364_CLAUDE_2_C_96d15c-1.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "imageAlt": "Claude can now fix and approve pull requests",
+    "imageCredit": "The Verge"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-23",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla starts rolling out FSD v15",
+    "takeaway": "The first wave adds Reality View, a real-time AI video view of the road, plus speed camera slowdowns and a new Bike Rack Mode.",
+    "source": "Teslarati",
+    "url": "https://www.teslarati.com/tesla-full-self-driving-v15-first-hand-look-at-reality-view-new-features/",
+    "image": "https://www.teslarati.com/wp-content/uploads/2026/11/v15_thumbnail-1000x600.jpg",
+    "imageAlt": "Tesla starts rolling out FSD v15",
+    "imageCredit": "Teslarati"
+   },
+   {
+    "tag": "Tesla",
+    "title": "Italy approves Tesla Assisted Driving",
+    "takeaway": "Italy is the 12th EU country to grant provisional approval for TAD, Europe's version of Tesla's supervised Full Self-Driving.",
+    "source": "Teslarati",
+    "url": "https://www.teslarati.com/tesla-assisted-driving-tad-lands-approval-italy-12th-eu-country/",
+    "image": "https://www.teslarati.com/wp-content/uploads/2025/11/fsd_supervised-interior-1-1000x600.jpg",
+    "imageAlt": "Italy approves Tesla Assisted Driving",
+    "imageCredit": "Teslarati"
+   },
+   {
+    "tag": "SpaceX",
+    "title": "SpaceX will retire the first Starship caught by the tower",
+    "takeaway": "Musk says Ship 42, caught by the chopsticks after Flight 15, will go on display instead of flying again.",
+    "source": "Space.com",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-will-retire-1st-starship-upper-stage-ever-caught-by-chopsticks-elon-musk-says",
+    "image": "https://cdn.mos.cms.futurecdn.net/FBiquE8ByNwXYMJZeaXVkm-2560-80.jpg",
+    "imageAlt": "SpaceX will retire the first Starship caught by the tower",
+    "imageCredit": "Space.com"
+   },
+   {
+    "tag": "EV",
+    "title": "Hyundai readies an all-electric Porter work truck",
+    "takeaway": "Hyundai is reportedly close to revealing an electric Porter pickup, its first new work truck in 22 years.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/21/rumor-hyundai-is-getting-ready-to-roll-out-an-all-new-all-electric-work-truck/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/porter_pickup.jpg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Hyundai readies an all-electric Porter work truck",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "AI",
+    "title": "NVIDIA releases a small self-driving AI model for cars",
+    "takeaway": "Alpamayo 2 Edge is a 2B-parameter model that plans and explains driving moves on NVIDIA's in-car DRIVE Thor computer.",
+    "source": "MarkTechPost",
+    "url": "https://www.marktechpost.com/2026/11/22/nvidia-alpamayo-2-edge-2b-reasoning-vla-drive-thor/",
+    "image": "https://www.marktechpost.com/wp-content/uploads/2026/11/WP-BLOG-BANNER-1113454-scaled.png",
+    "imageAlt": "NVIDIA releases a small self-driving AI model for cars",
+    "imageCredit": "MarkTechPost"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-20",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla Cybercab rides open to the public in Dallas",
+    "takeaway": "Dallas is the second US city after Austin where anyone can hail the steering-wheel-free Cybercab through the Tesla Robotaxi app.",
+    "source": "Teslarati",
+    "url": "https://www.teslarati.com/tesla-cybercab-without-steering-wheel-pedals-expands-public-rides-dallas/",
+    "image": "https://www.teslarati.com/wp-content/uploads/2026/07/tesla-cybercab-employee-rides-texas-1000x600.jpg",
+    "imageAlt": "Tesla Cybercab rides open to the public in Dallas",
+    "imageCredit": "Teslarati"
+   },
+   {
+    "tag": "SpaceX",
+    "title": "SpaceX designs rooftop mini cell towers for Starlink phones",
+    "takeaway": "Musk says the small towers go into production in 2027 to fix indoor dead zones, alongside a Direct-to-Cell V2 constellation next year with 40 times the bandwidth.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/19/elon-musk-says-spacex-has-a-plan-to-eliminate-cell-phone-dead-zones/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/10/starlink.jpg?resize=1200,800",
+    "imageAlt": "SpaceX designs rooftop mini cell towers for Starlink phones",
+    "imageCredit": "TechCrunch"
+   },
+   {
+    "tag": "Charging",
+    "title": "GM pilot will pay California EV owners for grid power",
+    "takeaway": "Select Southern California Edison customers with Chevy, GMC or Cadillac EVs can get over $16,000 toward vehicle-to-home gear and installation, and earn money when the grid needs power.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/19/gms-v2g-pilot-wants-to-pay-california-drivers-for-power-from-parked-evs/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/GM-hp-v2hsolutions.jpg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "GM pilot will pay California EV owners for grid power",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "EV",
+    "title": "Kia plans its cheapest EV yet for 2027",
+    "takeaway": "Kia says it will unveil a new small EV next year that could start around $22,000 to $24,000.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/19/kias-cheapest-ev-coming-2027-under-25k/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Kia-cheapest-EV-EV1.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Kia plans its cheapest EV yet for 2027",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "AI",
+    "title": "Google opens Genie 4 world generation to developers",
+    "takeaway": "Developers can now use the Gemini API and AI Studio to turn a text prompt or image into a playable 720p world with sound that changes on command.",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Genie_4_Social_Share.max-1440x810.png",
+    "imageAlt": "Google opens Genie 4 world generation to developers",
+    "imageCredit": "Google"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla's 2026.44.1 update goes wide with new FSD builds",
+    "takeaway": "HW4 cars get FSD v14.3.13 and HW3 cars get FSD v14.3 Lite, plus a new Charger Network View that makes charging pins easier to read on the map.",
+    "source": "Tesla Oracle",
+    "url": "https://www.teslaoracle.com/2026/11/18/tesla-update-2026-44-1-goes-wide-release-with-fsd-v14-3-lite-hw3-fsd-v14-3-13-hw4-and-charger-network-view-release-notes/",
+    "image": "https://www.teslaoracle.com/wp-content/uploads/2026/11/Tesla-Update-2026.44.1-Screenshot-Charger-Network.jpg",
+    "imageAlt": "Tesla's 2026.44.1 update goes wide with new FSD builds",
+    "imageCredit": "Tesla Oracle"
+   },
+   {
+    "tag": "Charging",
+    "title": "IONNA adds Plug & Charge for Teslas",
+    "takeaway": "Tesla drivers can now plug in and charge without an app at IONNA stations, which just opened its largest site yet with 22 bays of 400 kW charging in Westminster, California.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/18/ionna-enables-plug-charge-for-tesla-opens-22-bay-site-in-westminster-ca/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/P1240182.jpg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "IONNA adds Plug & Charge for Teslas",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "EV",
+    "title": "Ford starts making EV battery cells in Michigan",
+    "takeaway": "Ford's $3 billion Marshall plant is now shipping lower-cost LFP cells built with licensed CATL tech, first for prototypes of its small electric pickup.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/18/ford-us-battery-cells-catl-tech.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108554182-1795013717847-Final_inspection.jpg?v=1795014061&w=1920&h=1080",
+    "imageAlt": "Ford starts making EV battery cells in Michigan",
+    "imageCredit": "CNBC"
+   },
+   {
+    "tag": "Tesla",
+    "title": "Tesla opens its first Semi Megacharger in Texas",
+    "takeaway": "The 8-stall Mesquite site brings Tesla to 7 public Megacharger locations, well short of the 37 it planned to open in 2026.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/18/tesla-semi-megacharger-network-mesquite-texas/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Tesla-Megacharger-texas.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Tesla opens its first Semi Megacharger in Texas",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "AI",
+    "title": "OpenAI launches GPT-6.2 Astra and Sol",
+    "takeaway": "Astra is OpenAI's new top model for hard professional work and Sol is a cheaper everyday model, and both aim to do more with fewer tokens.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "image": "https://cdn.openai.com/mdx-assets/e193aefe-5e58-431c-8cd2-adadac0c1496/44573edd-9653-49b3-ba07-7b3643545ef9.d3072be3.png",
+    "imageAlt": "OpenAI launches GPT-6.2 Astra and Sol",
+    "imageCredit": "OpenAI"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-18",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Cybercab buyers can't charge at home yet",
+    "takeaway": "The $29,990 Cybercab has no onboard charger, so it only takes DC fast charging, and the wireless home pad Tesla has teased since 2023 still isn't for sale.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/17/tesla-cybercab-home-charging-wireless-problem/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2024/10/Tesla-wireless-charging-rate.jpg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Cybercab buyers can't charge at home yet",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "EV",
+    "title": "Waymo pulls its robotaxis off all US freeways",
+    "takeaway": "After California's DMV banned Waymo from state freeways over repeated construction zone incursions, Waymo paused freeway rides in every market while it reviews performance.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/17/waymo-suspends-freeway-rides-nationwide-after-california-dmv-order/",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/11/SF_WAYMO-FREEWAY_FRONT.jpg?resize=1200,801",
+    "imageAlt": "Waymo pulls its robotaxis off all US freeways",
+    "imageCredit": "TechCrunch"
+   },
+   {
+    "tag": "EV",
+    "title": "BMW starts building its first US-made EV, the iX5",
+    "takeaway": "The iX5 is coming off the Spartanburg line at about 70 a day, starts at $79,800 with up to an estimated 456 miles of range, and reaches dealers in early 2027.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/17/bmws-first-us-built-ev-delivers-435-miles-range-fast-charging/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/BMW-iX5-first-US-EV-1.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "BMW starts building its first US-made EV, the iX5",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "Charging",
+    "title": "GM EVs can now Plug & Charge at Electrify America",
+    "takeaway": "Chevrolet, Cadillac and GMC EVs with CCS ports enrolled in Energy Pass can start charging just by plugging in, and NACS models get the feature in early 2027.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/17/gm-easier-ev-drivers-charge-electrify-america/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/GM-EV-Charging-Electrify-America.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "GM EVs can now Plug & Charge at Electrify America",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "AI",
+    "title": "Google brings Gemini Tasks to free users",
+    "takeaway": "Gemini's Tasks mode, which can call businesses, book appointments and pay with Google Pay, is now free for the hundreds of millions of people using the new Gemini 4 Hydrogen model.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/17/google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472-1.jpg?w=1024",
+    "imageAlt": "Google brings Gemini Tasks to free users",
+    "imageCredit": "TechCrunch"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-17",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla will build Cybercabs at Giga Berlin",
+    "takeaway": "Tesla is spending €3 billion on a new Giga Berlin building that can make up to 1 million Cybercabs a year, with construction starting in 2027 and production in 2029.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/16/tesla-goes-all-in-on-the-cybercab-with-upcoming-e3b-berlin-gigafactory-expansion/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/09/Tesla-cybercab-Getty.jpg?resize=1200,900",
+    "imageAlt": "Tesla will build Cybercabs at Giga Berlin",
+    "imageCredit": "TechCrunch"
+   },
+   {
+    "tag": "Tesla",
+    "title": "Tesla nearly doubles its Miami Robotaxi area",
+    "takeaway": "The Miami service zone grew from about 31 to 59 square miles and now reaches Downtown Miami, Brickell and Biscayne Bay, days after Robotaxi went 24/7.",
+    "source": "Not a Tesla App",
+    "url": "https://www.notateslaapp.com/news/5021/tesla-nearly-doubles-miami-robotaxi-service-area-expands-into-downtown",
+    "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/robotaxi-miami-expansion-nov-16-2026.webp/819428dc1dbc0c0385682c1a276ebcf1/robotaxi-miami-expansion-nov-16-2026.jpg",
+    "imageAlt": "Tesla nearly doubles its Miami Robotaxi area",
+    "imageCredit": "Not a Tesla App"
+   },
+   {
+    "tag": "SpaceX",
+    "title": "Musk says Starship V4 will be about 70 meters long",
+    "takeaway": "The next Starship upper stage will be roughly 40% longer, carry over 60% more propellant and use nine Raptor engines instead of six.",
+    "source": "Space.com",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/elon-musk-says-spacexs-starship-already-the-largest-rocket-on-earth-will-get-even-bigger-with-next-gen-v4-model",
+    "image": "https://cdn.mos.cms.futurecdn.net/3Fkrm7hcfY8Smci3nzStBA-2560-80.jpg",
+    "imageAlt": "Musk says Starship V4 will be about 70 meters long",
+    "imageCredit": "Space.com"
+   },
+   {
+    "tag": "EV",
+    "title": "BYD is bringing its $10K Seagull EV to Europe",
+    "takeaway": "The bigger second-generation Seagull, with five-minute Flash Charging and rear-wheel drive, will reportedly replace the larger Dolphin hatch overseas.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/16/byd-bringing-10000-great-seagull-ev-overseas/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/BYD-Great-Seagull-Europe.jpeg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "BYD is bringing its $10K Seagull EV to Europe",
+    "imageCredit": "Electrek"
+   },
+   {
+    "tag": "AI",
+    "title": "Alibaba launches its Qwen4-Max AI model",
+    "takeaway": "Alibaba's new flagship model has a 1 million token context window and native vision, and it cuts the average cost per task by about 60% versus the last version.",
+    "source": "Alibaba Cloud",
+    "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max",
+    "image": "https://img.alicdn.com/tfs/TB1xpNqnmslXu8jSZFuXXXg7FXa-1200-630.png",
+    "imageAlt": "Alibaba launches its Qwen4-Max AI model",
+    "imageCredit": "Alibaba Cloud"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-16",
+  "stories": [
+   {
+    "tag": "Tesla",
+    "title": "Tesla opens personal Cybercab orders at $29,990",
+    "takeaway": "Invited buyers can order the two-seat Cybercab for December delivery, but it needs a $299 a month autonomy plan and only runs inside Robotaxi zones in Texas and Florida. Musk said the fee is too high and should be closer to $115.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/14/tesla-opens-cybercab-pre-orders-for-personal-use-with-geo-restrictions-and-a-299-monthly-fee/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/10/tesla-cybercab-getty.jpg?resize=1200,834",
+    "imageAlt": "Tesla opens personal Cybercab orders at $29,990",
+    "imageCredit": "TechCrunch"
+   },
+   {
+    "tag": "SpaceX",
+    "title": "SpaceX catches Starship from orbit for the first time",
+    "takeaway": "Ship 42 deployed 26 Starlink V3 satellites, circled Earth 14 times and landed in the tower arms 22.5 hours after launch. The Super Heavy booster aborted its catch after a short boostback burn and was destroyed offshore.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/14/spacex-plans-to-try-first-ever-catch-of-starship-rocket-from-orbit.html",
+    "image": null,
+    "imageAlt": "SpaceX catches Starship from orbit for the first time",
+    "imageCredit": "CNBC"
+   },
+   {
+    "tag": "Tesla",
+    "title": "Tesla Robotaxi now runs 24/7 in every city it serves",
+    "takeaway": "Service went from 20-hour days to around the clock in under two weeks, and Tesla also launched in San Antonio and grew its Austin service area.",
+    "source": "Drive Tesla",
+    "url": "https://driveteslacanada.ca/news/drive-tesla-download-november-9-15/",
+    "image": "https://driveteslacanada.ca/wp-content/uploads/2026/11/drive-tesla-download-november-9-15.jpg",
+    "imageAlt": "Tesla Robotaxi now runs 24/7 in every city it serves",
+    "imageCredit": "Drive Tesla"
+   },
+   {
+    "tag": "Tesla",
+    "title": "Tesla China sales hit their lowest month since 2022",
+    "takeaway": "Tesla sold 8,817 cars in China in October, down 66% from a year earlier, while Giga Shanghai still exported more than 59,000 vehicles.",
+    "source": "Drive Tesla",
+    "url": "https://driveteslacanada.ca/news/drive-tesla-download-november-9-15/",
+    "image": null,
+    "imageAlt": "Tesla China sales hit their lowest month since 2022",
+    "imageCredit": "Drive Tesla"
+   },
+   {
+    "tag": "EV",
+    "title": "Nissan's $20K NX7 plug-in hybrid gets about 198 miles of electric range",
+    "takeaway": "Dongfeng Nissan opened orders in China for the Model Y-sized NX7, which pairs a 40.9 kWh LFP battery with a small gas engine for about 1,035 miles of total range.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/11/14/20k-nissan-nx7-phev-goes-on-sale-with-nearly-200-miles-of-electric-range/",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/nissan_nx7.jpg?quality=82&strip=all&resize=1200,628",
+    "imageAlt": "Nissan's $20K NX7 plug-in hybrid gets about 198 miles of electric range",
+    "imageCredit": "Electrek"
+   }
+  ]
+ },
+ {
   "date": "2026-11-09",
   "stories": [
    {
