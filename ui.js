@@ -4,6 +4,7 @@ const value = (CONFIG.BEEHIIV_EMBED_URL || '').trim();
 const formId = value.match(/[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}/i)?.[0];
 if (formId) {
  const loadEmbed = (container) => {
+  if (container.querySelector("iframe, script")) return;
   const observer = new MutationObserver(() => {
    const frame = container.querySelector('iframe');
    if (!frame) return;
@@ -40,6 +41,9 @@ if (formId) {
  } else {
   containers.forEach(loadEmbed);
  }
+ document.addEventListener("fullcharge:signup", () => {
+  document.querySelectorAll("#caught-nl .nl-embed").forEach(loadEmbed);
+ });
 }
 const d=document.querySelector(".disc"),m=document.querySelector(".menu");
 if(d&&m){

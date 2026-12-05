@@ -23,7 +23,7 @@ function chargerCard(c,o){o=o||{};const kw=c.amps*0.24,mph=o.eff?miPerHr(kw,o.ef
  return `<article class="chg${o.tesla&&c.plug==="NACS"?" top":""}"><div class="chg-h"><div><div class="chg-n">${c.name}</div><div class="chg-v">${c.variant}</div></div><div class="chg-p">${usd(c.price)}<small>on Amazon, ${CHARGER_PRICE_DATE}</small></div></div>
  <div class="chg-spec"><span class="plug ${c.plug==="NACS"?"nacs":"j"}">${c.plug}</span><span>${c.amps}A</span><span>${kw.toFixed(1)} kW</span>${mph?`<span>~${Math.round(mph)} mi per hr</span>`:""}<span>${c.rating}★ (${c.reviews})</span></div>
  ${fit}<p class="chg-who"><b>For:</b> ${c.who}</p><p class="chg-why">${c.why}</p><p class="chg-in">${c.install}</p>
- <a class="pill w chg-b" href="${amzUrl(c.asin)}" target="_blank" rel="sponsored noopener">See it on Amazon</a></article>`}
+ <a class="pill w chg-b" href="${amzUrl(c.asin)}" target="_blank" rel="sponsored nofollow noopener">See it on Amazon</a></article>`}
 // Disclosure is only true once an Associates tag is set. Until then, the fallback line.
 const AMZ_TAGGED=!!((typeof CONFIG!=="undefined"&&CONFIG.AMAZON_TAG)||"").trim();
 const AMZ_DISCLOSE=AMZ_TAGGED?"As an Amazon Associate I earn from qualifying purchases. Prices as of "+CHARGER_PRICE_DATE+"; the Amazon page has the current one.":"Some links may become affiliate links. Prices as of "+CHARGER_PRICE_DATE+".";
